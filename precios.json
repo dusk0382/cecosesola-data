@@ -1,7 +1,7 @@
 {
-  "fecha_actualizacion": "2026-12-06 18:32:04",
+  "fecha_actualizacion": "2026-12-11 03:02:46",
   "id_scheme": "api-v1",
-  "total_productos": 580,
+  "total_productos": 585,
   "productos": [
     {
       "nombre": "ABONO LIQUIDO",
@@ -17,25 +17,25 @@
     },
     {
       "nombre": "Aceite Agroil De 800ml",
-      "precio": 1785,
+      "precio": 1792,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4b7e087e0c24fcc1.jpg",
       "id": "1795"
     },
     {
       "nombre": "Aceite de Oliva 250ml Extra Virgen",
-      "precio": 5850,
+      "precio": 5880,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c44636653ff49050.jpg",
       "id": "1486"
     },
     {
       "nombre": "Aceite de Soya Vatel 1litro",
-      "precio": 2765,
+      "precio": 2795,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/db0c84ae4859f095.jpg",
       "id": "284"
     },
     {
       "nombre": "Aceite el Rey 800ml",
-      "precio": 1785,
+      "precio": 1792,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "1882"
     },
@@ -47,43 +47,43 @@
     },
     {
       "nombre": "Aceite Naturoil 850ml",
-      "precio": 2255,
+      "precio": 2265,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a5ed5c93cf5ee196.jpg",
       "id": "1565"
     },
     {
       "nombre": "Aceite Vatel 800 ml",
-      "precio": 2012.54,
+      "precio": 2021.98,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0e297bda27d9baa4.jpg",
       "id": "1740"
     },
     {
       "nombre": "Aceituna Enteras Eureka 500gr",
-      "precio": 3590,
+      "precio": 3650,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/95b5be382807501b.jpg",
       "id": "1848"
     },
     {
       "nombre": "Aceituna Rellena La Giralda 200gr",
-      "precio": 2095,
+      "precio": 2110,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9568d62bb65884e1.jpg",
       "id": "1543"
     },
     {
       "nombre": "Aceitunas Enteras Giralda 200gr",
-      "precio": 1610,
+      "precio": 1630,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "1231"
     },
     {
       "nombre": "Aceitunas Eureka De Olives 200gr",
-      "precio": 1850,
+      "precio": 1870,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/06ee2810516280d0.jpg",
       "id": "1872"
     },
     {
       "nombre": "Aceitunas Rellenas Eureka 200gr",
-      "precio": 2230,
+      "precio": 2250,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/385e06a6c6a4491a.jpg",
       "id": "1627"
     },
@@ -95,7 +95,7 @@
     },
     {
       "nombre": "Afrecho 8 de Marzo",
-      "precio": 1360,
+      "precio": 1390,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d6d6c3d8c93b3247.jpg",
       "id": "285"
     },
@@ -107,25 +107,25 @@
     },
     {
       "nombre": "Ajo Rp",
-      "precio": 6055,
+      "precio": 6066.94,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ab086dd7c82c436b.jpg",
       "id": "1663"
     },
     {
       "nombre": "Alcaparra Eureka 200gr",
-      "precio": 1695,
+      "precio": 1710,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a73078d4b10a1736.jpg",
       "id": "1482"
     },
     {
       "nombre": "Alcaparra Eureka 500gr",
-      "precio": 3330,
+      "precio": 3370,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/740da786f7268373.jpg",
       "id": "1851"
     },
     {
       "nombre": "Alcaparra La Giralda 200gr",
-      "precio": 2090,
+      "precio": 2110,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cf84b515063ae379.jpg",
       "id": "1826"
     },
@@ -143,7 +143,7 @@
     },
     {
       "nombre": "Aliños Curcuma 50gr",
-      "precio": 1625,
+      "precio": 1635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1965c11769f055a4.jpg",
       "id": "664"
     },
@@ -155,55 +155,55 @@
     },
     {
       "nombre": "Arroz Doña Emilia 900gr",
-      "precio": 617.9,
+      "precio": 642,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/458a812fe18e2342.jpg",
       "id": "1446"
     },
     {
       "nombre": "Arroz Kaly Premium 900gr",
-      "precio": 895,
+      "precio": 910,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/88da67bb52644a65.jpg",
       "id": "1813"
     },
     {
       "nombre": "Arroz Kaly Superior 900gr",
-      "precio": 667.9,
+      "precio": 669.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fb8f5f1c42993ee1.jpg",
       "id": "1850"
     },
     {
       "nombre": "Arroz Masia 900gr",
-      "precio": 686.3,
+      "precio": 673.2,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fab25d1f69dbb325.jpg",
       "id": "1583"
     },
     {
       "nombre": "Arroz Primor Clasico 900gr",
-      "precio": 985,
+      "precio": 993.2,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/37f0d24810ee1e04.jpg",
       "id": "291"
     },
     {
       "nombre": "Atun Diplomatico Natural 170gr",
-      "precio": 1585,
+      "precio": 1610,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4388091041036101.jpg",
       "id": "1174"
     },
     {
       "nombre": "Atún Diplomático Natural 170gr",
-      "precio": 1585,
+      "precio": 1610,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c87e5ad817b055de.jpg",
       "id": "1506"
     },
     {
       "nombre": "Atun Margarita Natural",
-      "precio": 2330,
+      "precio": 2350,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/641e54496cdac2a2.jpg",
       "id": "297"
     },
     {
       "nombre": "Atun Margarita Rojo 140gr",
-      "precio": 2525,
+      "precio": 2550,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f771f9f50ff4bb09.jpg",
       "id": "1182"
     },
@@ -215,91 +215,91 @@
     },
     {
       "nombre": "Atun Peñero azul 160g",
-      "precio": 1585,
+      "precio": 1610,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8ec738f8575c32bc.jpg",
       "id": "1688"
     },
     {
       "nombre": "Atun Peñero Natural (Azul) 140gr",
-      "precio": 1530,
+      "precio": 1540,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/af97ff08149674d7.jpg",
       "id": "1871"
     },
     {
       "nombre": "Atun Peñero Natural 160gr",
-      "precio": 1585,
+      "precio": 1610,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/14247deeeb5f4225.jpg",
       "id": "1550"
     },
     {
       "nombre": "Atun Peñero Solido",
-      "precio": 2099.1,
+      "precio": 2110,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/70f19d9b44659ab4.jpg",
       "id": "298"
     },
     {
       "nombre": "Avena 8 de Marzo",
-      "precio": 742,
+      "precio": 752,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ac6371e0ed2a685a.jpg",
       "id": "1570"
     },
     {
       "nombre": "Avena de Vita 400 gms",
-      "precio": 728,
+      "precio": 735,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/57541057207b2a55.jpg",
       "id": "1494"
     },
     {
       "nombre": "Avena Don Jorge",
-      "precio": 776.74,
+      "precio": 779.93,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/05927dbeb1938b46.jpg",
       "id": "299"
     },
     {
       "nombre": "Avena Quaker",
-      "precio": 1450,
+      "precio": 1465,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/df722db7ffd040de.jpg",
       "id": "300"
     },
     {
       "nombre": "Azucar De Jesus 1kg",
-      "precio": 1020,
+      "precio": 1025,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f1560a4d18a95172.jpg",
       "id": "1637"
     },
     {
       "nombre": "Azucar Konfit 1kg",
-      "precio": 1075,
+      "precio": 1080,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bb46e3a8008c0687.jpg",
       "id": "1520"
     },
     {
       "nombre": "AZUCAR LA PASTORA 1kg",
-      "precio": 1130,
+      "precio": 1140,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1fcdb48ed49304b9.jpg",
       "id": "1432"
     },
     {
       "nombre": "Azucar La Pastora 1kg",
-      "precio": 1130,
+      "precio": 1140,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/07812fc9199135b2.jpg",
       "id": "306"
     },
     {
       "nombre": "Bombillo Led 15w",
-      "precio": 850,
+      "precio": 870,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d9343be5a543ef24.jpg",
       "id": "1164"
     },
     {
       "nombre": "Bombillos Amarillo 100W",
-      "precio": 465,
+      "precio": 470,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/07d46bc45601b1a3.jpg",
       "id": "1126"
     },
     {
       "nombre": "Bombillos LedCell 15w",
-      "precio": 850,
+      "precio": 870,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/50b2d80f062e7b8b.jpg",
       "id": "1657"
     },
@@ -311,15 +311,21 @@
     },
     {
       "nombre": "Brotes Sanare",
-      "precio": 275,
+      "precio": 280,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/36cb945a1c8f9e50.jpg",
       "id": "308"
     },
     {
       "nombre": "Cachitos *20",
-      "precio": 854.25,
+      "precio": 858,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a79d57937c2efcb4.jpg",
       "id": "309"
+    },
+    {
+      "nombre": "Cactus",
+      "precio": 421.72,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d4c3e8be3f609532.jpg",
+      "id": "1750"
     },
     {
       "nombre": "Café Cordillera 200gr",
@@ -329,49 +335,49 @@
     },
     {
       "nombre": "Café Cordillera 500gr",
-      "precio": 5895,
+      "precio": 5920,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ef93aa7c37ddd46f.jpg",
       "id": "312"
     },
     {
       "nombre": "Cafe en Grano Dulce Amargo 250gr",
-      "precio": 2550,
+      "precio": 2570,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cc343469c63ec0ae.jpg",
       "id": "1521"
     },
     {
       "nombre": "Cafe En Grano Dulce Amargo De 400gr",
-      "precio": 4070,
+      "precio": 4080,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/137e9bfbb6601feb.jpg",
       "id": "1556"
     },
     {
       "nombre": "Cafe En Grano Frontino 400gr",
-      "precio": 4070,
+      "precio": 4080,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a7f2526ed1d93376.jpg",
       "id": "1166"
     },
     {
       "nombre": "Café En Grano La Coromotana 250gr",
-      "precio": 2550,
+      "precio": 2570,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/21cac7954fb487a6.jpg",
       "id": "1200"
     },
     {
       "nombre": "Café Lo Nuestro",
-      "precio": 2280,
+      "precio": 2295,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ccc85903c92b1964.jpg",
       "id": "314"
     },
     {
       "nombre": "Café Matilde",
-      "precio": 2250,
+      "precio": 2260,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4d5ce745de63f38a.jpg",
       "id": "315"
     },
     {
       "nombre": "Cafe Varynas 200gr",
-      "precio": 2250,
+      "precio": 2260,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7aac2c7b6c9ef4f8.jpg",
       "id": "310"
     },
@@ -383,37 +389,37 @@
     },
     {
       "nombre": "Caraota Rojas Pesadas 1/2kg",
-      "precio": 1012.5,
+      "precio": 1017.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2b55bff58fd85dcc.jpg",
       "id": "1220"
     },
     {
       "nombre": "Caraotas Negra De Vita 400gr",
-      "precio": 850,
+      "precio": 785,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/12f2da32dc81daf4.jpg",
       "id": "316"
     },
     {
       "nombre": "Caraotas Negra El Maizalito 400gr",
-      "precio": 855.9,
+      "precio": 861.1,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7e262200b2c932e5.jpg",
       "id": "317"
     },
     {
       "nombre": "Caraotas Negra Pesada 1/2 Kg",
-      "precio": 1012.5,
+      "precio": 1017.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/02d4c499205ed83b.jpg",
       "id": "318"
     },
     {
       "nombre": "Caraotas RP",
-      "precio": 2025,
+      "precio": 2035,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4308d0f0733997c0.jpg",
       "id": "1769"
     },
     {
       "nombre": "Carne De Soya Soy Tex 200gr",
-      "precio": 865,
+      "precio": 875,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/76243d49d6becdab.jpg",
       "id": "319"
     },
@@ -431,37 +437,37 @@
     },
     {
       "nombre": "Cepillo De Barrer",
-      "precio": 2390,
+      "precio": 2420,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0f66eadf25972f22.jpg",
       "id": "794"
     },
     {
       "nombre": "Cepillo Dental Colgate",
-      "precio": 1150,
+      "precio": 1180,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/51c5dc7cedb21274.jpg",
       "id": "795"
     },
     {
       "nombre": "cepillo dental colgate zig zag",
-      "precio": 1131.03,
+      "precio": 1135.67,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f7c9565e310185ed.jpg",
       "id": "1735"
     },
     {
       "nombre": "Cepillo Dental Kids Colgate",
-      "precio": 1126.08,
+      "precio": 1130.71,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/651e18a1719b5772.jpg",
       "id": "1604"
     },
     {
       "nombre": "Cera Tulipan Blanca 1lt",
-      "precio": 2545,
+      "precio": 2565,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7feeb55843ee0df9.jpg",
       "id": "1472"
     },
     {
       "nombre": "Cera Tulipan Blanca 500ml",
-      "precio": 1285,
+      "precio": 1295,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5a8a1dd808c271a9.jpg",
       "id": "1473"
     },
@@ -479,19 +485,19 @@
     },
     {
       "nombre": "Cereal Planet Fruit Santoni 240gr",
-      "precio": 1820,
+      "precio": 1830,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4b96cee073414418.jpg",
       "id": "1505"
     },
     {
       "nombre": "Cereal Space Pop Chocolate Santoni 240gr",
-      "precio": 1820,
+      "precio": 1830,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b47cacae17b49001.jpg",
       "id": "1691"
     },
     {
       "nombre": "Cerelac Nestle 400gr",
-      "precio": 5880,
+      "precio": 5898.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0d285cf85217828c.jpg",
       "id": "799"
     },
@@ -521,7 +527,7 @@
     },
     {
       "nombre": "Chocolate Terry 400gr",
-      "precio": 1850,
+      "precio": 1865,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/80db79d63419f516.jpg",
       "id": "1814"
     },
@@ -545,7 +551,7 @@
     },
     {
       "nombre": "Cocadas",
-      "precio": 1325,
+      "precio": 1335.9,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/163397ba71cd28f6.jpg",
       "id": "322"
     },
@@ -557,19 +563,19 @@
     },
     {
       "nombre": "Combo #01",
-      "precio": 485.78,
+      "precio": 512.09,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/00f64de8b7b53ca5.jpg",
       "id": "1791"
     },
     {
       "nombre": "Combo #02",
-      "precio": 607.22,
+      "precio": 637.61,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6a2771171b66e113.jpg",
       "id": "1748"
     },
     {
       "nombre": "COMBO #3",
-      "precio": 632.53,
+      "precio": 712.91,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1f20bbe4ceefba4f.jpg",
       "id": "1610"
     },
@@ -587,61 +593,61 @@
     },
     {
       "nombre": "Compota Heinz Manzana 186gr",
-      "precio": 625,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/af52dd3f3084e58d.jpg",
       "id": "1112"
     },
     {
       "nombre": "Compota Heinz Pera 186gr",
-      "precio": 625,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e9cf8e3824c320c4.jpg",
       "id": "1113"
     },
     {
       "nombre": "Compota Heinz Pera 186gr",
-      "precio": 625,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7427f714f8245cce.jpg",
       "id": "1518"
     },
     {
       "nombre": "Compota Heniz 186gr",
-      "precio": 620,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/40930f9b9cdda4f9.jpg",
       "id": "1672"
     },
     {
       "nombre": "Compota Natulac Manzana 186gr",
-      "precio": 625,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/3fe92ceaa7412380.jpg",
       "id": "997"
     },
     {
       "nombre": "Compota Natulac Pera 186gr",
-      "precio": 625,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/327275014beee54f.jpg",
       "id": "998"
     },
     {
       "nombre": "Crema Arroz Mary 450gr",
-      "precio": 910.2,
+      "precio": 915.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5b4e060d501ac920.jpg",
       "id": "323"
     },
     {
       "nombre": "Crema Colgate Triple Accion",
-      "precio": 1415,
+      "precio": 1426.4,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1c5a6c65654f455c.jpg",
       "id": "1002"
     },
     {
       "nombre": "Crema Colgate Triple Accion 60gr",
-      "precio": 1250,
+      "precio": 1426.4,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b9440687b54d1d55.jpg",
       "id": "1705"
     },
     {
       "nombre": "Crema De Arroz Primor 450gr",
-      "precio": 1255,
+      "precio": 1265,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fc2919ecba5db690.jpg",
       "id": "324"
     },
@@ -689,25 +695,25 @@
     },
     {
       "nombre": "Crema Dental Alident Gel Azul 100gr",
-      "precio": 910,
+      "precio": 915,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8b0486e99283cc01.jpg",
       "id": "1857"
     },
     {
       "nombre": "Crema Dental Alident Gel Verde 100gr",
-      "precio": 910,
+      "precio": 915,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/211eb8b3e5d9350e.jpg",
       "id": "1856"
     },
     {
       "nombre": "Crema Dental Colgate 90gr",
-      "precio": 1210,
+      "precio": 1220,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "1107"
     },
     {
       "nombre": "Crema Dental Kids Colgate 50gr",
-      "precio": 1666.24,
+      "precio": 1673.08,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/38e3cc7b2cd492d6.jpg",
       "id": "1000"
     },
@@ -719,73 +725,73 @@
     },
     {
       "nombre": "Crema Galactic Triple Max 75gr",
-      "precio": 940,
+      "precio": 950,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1136d0735b671bad.jpg",
       "id": "1496"
     },
     {
       "nombre": "Cubito Maggi",
-      "precio": 195,
+      "precio": 198,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/42fecc26605bb2f5.jpg",
       "id": "1006"
     },
     {
       "nombre": "Desodorante Every Night Baby Pink 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a411b9833b7f11c4.jpg",
       "id": "1011"
     },
     {
       "nombre": "Desodorante Every Night Fresh 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c3c1ebd193c7bcf4.jpg",
       "id": "1759"
     },
     {
       "nombre": "Desodorante Every Night Happy 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ba7cd651da876b6f.jpg",
       "id": "1758"
     },
     {
       "nombre": "Desodorante Every Night Men 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fbbd075eeb19b63c.jpg",
       "id": "1012"
     },
     {
       "nombre": "Desodorante Every Night Naturelle 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cca87e116236191c.jpg",
       "id": "1013"
     },
     {
       "nombre": "Desodorante Every Night Nutrelle 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1df4508f96f8df8c.jpg",
       "id": "1715"
     },
     {
       "nombre": "Desodorante Every Night Power 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9fa44cdb3e3c0e75.jpg",
       "id": "1014"
     },
     {
       "nombre": "Desodorante Every Night Pure 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ff5bcc8fa9f8cbfb.jpg",
       "id": "1757"
     },
     {
       "nombre": "Desodorante Every Night Sport 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/78a716337b5f0408.jpg",
       "id": "1015"
     },
     {
       "nombre": "Desodorante Every Night Spring 90ml",
-      "precio": 2030,
+      "precio": 2050,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9d54f6f6f026e333.jpg",
       "id": "1016"
     },
@@ -827,13 +833,13 @@
     },
     {
       "nombre": "Desperdicio Mf",
-      "precio": 280.11,
+      "precio": 281.26,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cd80c7a2ec35eff0.jpg",
       "id": "1587"
     },
     {
       "nombre": "Diablito Plumrose 110gr",
-      "precio": 2120,
+      "precio": 2140,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2fe0bf95d2dd4e4f.jpg",
       "id": "1019"
     },
@@ -868,14 +874,20 @@
       "id": "1128"
     },
     {
+      "nombre": "FACHADA PEQUEÑA",
+      "precio": 1867.64,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2e329aa500f562e6.jpg",
+      "id": "1616"
+    },
+    {
       "nombre": "FERIA GRANDE",
-      "precio": 1049,
+      "precio": 1055,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7caad77d2a4d4e9a.jpg",
       "id": "1590"
     },
     {
       "nombre": "Fideo Capri 250gr",
-      "precio": 1120,
+      "precio": 1125,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/674c4a34a8651bdd.jpg",
       "id": "1403"
     },
@@ -893,25 +905,25 @@
     },
     {
       "nombre": "Fororo Valle Hondo 400gr",
-      "precio": 719.5,
+      "precio": 723.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d7e9290b0300bb44.jpg",
       "id": "327"
     },
     {
       "nombre": "Fosforo Refuego",
-      "precio": 136.83,
+      "precio": 137.39,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/193faa3cedd9d1fd.jpg",
       "id": "1134"
     },
     {
       "nombre": "FRESA",
-      "precio": 1685,
+      "precio": 1695,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c2366bbe74cdb759.jpg",
       "id": "1526"
     },
     {
       "nombre": "Frijol Pico Negro Maizal 400gr",
-      "precio": 754.35,
+      "precio": 750.07,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/beb83e9387a39560.jpg",
       "id": "1596"
     },
@@ -953,13 +965,13 @@
     },
     {
       "nombre": "Galleta Honny Brand 26gr",
-      "precio": 2550,
+      "precio": 2570,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4d7a43d4331bad04.jpg",
       "id": "1032"
     },
     {
       "nombre": "Galleta Kraker Brand 26gr",
-      "precio": 2550,
+      "precio": 2570,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/562a9a07c18f9345.jpg",
       "id": "1036"
     },
@@ -971,19 +983,19 @@
     },
     {
       "nombre": "Galleta Maria Italia 150gr",
-      "precio": 580,
+      "precio": 590,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/dc7ca0ca4668b1b5.jpg",
       "id": "1039"
     },
     {
       "nombre": "Galleta Maria Selecta Puig 250gr",
-      "precio": 1540,
+      "precio": 1555,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/518a0dfc458040fc.jpg",
       "id": "51"
     },
     {
       "nombre": "Galleta Naranja Ranch 250gr",
-      "precio": 920,
+      "precio": 930,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a684aca2ddd0b14d.jpg",
       "id": "1916"
     },
@@ -1007,13 +1019,13 @@
     },
     {
       "nombre": "Galleta Soda Carabobo 250gr",
-      "precio": 1330,
+      "precio": 1340,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c7f2f54d3f75c3f9.jpg",
       "id": "1050"
     },
     {
       "nombre": "Galleta Soda El Sol Puig 240gr",
-      "precio": 1520,
+      "precio": 1530,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9bdbcfdf27c7d42e.jpg",
       "id": "1052"
     },
@@ -1031,31 +1043,31 @@
     },
     {
       "nombre": "Galletas Coco Ranch",
-      "precio": 920,
+      "precio": 930,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/3bb74003b1b20a6c.jpg",
       "id": "1739"
     },
     {
       "nombre": "Gel Mentolado Avivir",
-      "precio": 1920,
+      "precio": 1950,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/13a64bd18d0f8c8b.jpg",
       "id": "954"
     },
     {
       "nombre": "Gelatina De Cabello Every Nigth 250gr",
-      "precio": 2790,
+      "precio": 2800,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7c7d97c0a33bd40a.jpg",
       "id": "1502"
     },
     {
       "nombre": "Gelatina De Cabello Every Nigth 250gr",
-      "precio": 2790,
+      "precio": 2800,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/169d001fb23967eb.jpg",
       "id": "1513"
     },
     {
       "nombre": "Gelatina De Cabello Every Nigth 250gr",
-      "precio": 2790,
+      "precio": 2800,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4cf306c7e0a72162.jpg",
       "id": "1517"
     },
@@ -1121,31 +1133,31 @@
     },
     {
       "nombre": "Gelatina Sonrisa Cereza 96gr",
-      "precio": 1335,
+      "precio": 1370,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2b5998b4a6176028.jpg",
       "id": "200"
     },
     {
       "nombre": "Gelatina Sonrisa Frambuesa 96gr",
-      "precio": 1335,
+      "precio": 1370,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5df8dddf2cd4fb1f.jpg",
       "id": "201"
     },
     {
       "nombre": "Gelatina Sonrisa Fresa 66gr",
-      "precio": 1335,
+      "precio": 1370,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e8936ee32f043159.jpg",
       "id": "1468"
     },
     {
       "nombre": "Gelatina Sonrisa Uva 66gr",
-      "precio": 1335,
+      "precio": 1370,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cb396f809fcb4b85.jpg",
       "id": "1344"
     },
     {
       "nombre": "Gelatina Sonrissa Tutti-Frutti 66gr",
-      "precio": 1335,
+      "precio": 1370,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/faf4e075f09d12a9.jpg",
       "id": "1481"
     },
@@ -1169,61 +1181,61 @@
     },
     {
       "nombre": "Harina De Avena Quaker 400gr",
-      "precio": 1450,
+      "precio": 1465,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/71fa3a429797eb28.jpg",
       "id": "703"
     },
     {
       "nombre": "Harina de Trigo Leudante Especial 900gr",
-      "precio": 769.95,
+      "precio": 775.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/af113f6af1a69e7e.jpg",
       "id": "1512"
     },
     {
       "nombre": "Harina de Trigo Mary Leudante 900gr",
-      "precio": 833.3,
+      "precio": 836.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bf7b05940b04fb2e.jpg",
       "id": "1450"
     },
     {
       "nombre": "Harina De Trigo Todo Uso Especial 900gr",
-      "precio": 737.95,
+      "precio": 742.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2e3890b5ca3f2ba0.jpg",
       "id": "1553"
     },
     {
       "nombre": "Harina Doña Emilia 900gr",
-      "precio": 659,
+      "precio": 663.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bae7403a3ec5ef11.jpg",
       "id": "1709"
     },
     {
       "nombre": "Harina Doña Emilia Mezcla 900gr",
-      "precio": 645,
+      "precio": 649.96,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8cce0c17a898b3f5.jpg",
       "id": "1733"
     },
     {
       "nombre": "Harina Kaly 900gr",
-      "precio": 645,
+      "precio": 649.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c10c565714b3427a.jpg",
       "id": "1786"
     },
     {
       "nombre": "Harina Masia 900gr",
-      "precio": 717.95,
+      "precio": 722.1,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0377b3d7a5e91047.jpg",
       "id": "1591"
     },
     {
       "nombre": "Harina Pan Amarilla 1Kg",
-      "precio": 909.95,
+      "precio": 918.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/43231b02af3b5333.jpg",
       "id": "1146"
     },
     {
       "nombre": "Harina Pan Normal 1kg",
-      "precio": 909.95,
+      "precio": 918.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/472607f8c55c57bb.jpg",
       "id": "1572"
     },
@@ -1235,73 +1247,73 @@
     },
     {
       "nombre": "Huevos Medio Carton",
-      "precio": 2220,
+      "precio": 2230,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7566e1c35d09c872.jpg",
       "id": "330"
     },
     {
       "nombre": "JABON ALIVE BEBE DE 400G",
-      "precio": 910,
+      "precio": 920,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2df93740640e1e09.jpg",
       "id": "1744"
     },
     {
       "nombre": "JABON ALIVE BEBE DE 400G",
-      "precio": 910,
+      "precio": 920,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/20ec8e3bc34c53b8.jpg",
       "id": "1774"
     },
     {
       "nombre": "JABON ALIVE BEBE DE 900G",
-      "precio": 1865,
+      "precio": 1880,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f0909ba85e05050b.jpg",
       "id": "1745"
     },
     {
       "nombre": "JABON ALIVE BEBE ROSADO DE 900G",
-      "precio": 1865,
+      "precio": 1880,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6a5409ac56a689f4.jpg",
       "id": "1773"
     },
     {
       "nombre": "Jabon De Baño Dalan 125gr",
-      "precio": 845,
+      "precio": 855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a1ebd603400ce8df.jpg",
       "id": "1144"
     },
     {
       "nombre": "Jabon De Baño Dalan 125gr",
-      "precio": 845,
+      "precio": 855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/38df9924ce3556e9.jpg",
       "id": "1145"
     },
     {
       "nombre": "Jabon De Baño Dalan 125gr",
-      "precio": 845,
+      "precio": 855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/da33c3fe2999a22c.jpg",
       "id": "1213"
     },
     {
       "nombre": "Jabón De Baño Dalan 125gr",
-      "precio": 845,
+      "precio": 855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b3589d0c8214459e.jpg",
       "id": "1223"
     },
     {
       "nombre": "Jabon De Baño Dalan 125gr",
-      "precio": 845,
+      "precio": 855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b7d9f6ccb74d96a9.jpg",
       "id": "1246"
     },
     {
       "nombre": "Jabon De Baño Dalan 125gr",
-      "precio": 845,
+      "precio": 855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ea4c005f575a7a04.jpg",
       "id": "1330"
     },
     {
       "nombre": "Jabon De Baño Dalan 125gr",
-      "precio": 845,
+      "precio": 855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/db85b4d0f8aef9af.jpg",
       "id": "1343"
     },
@@ -1343,13 +1355,13 @@
     },
     {
       "nombre": "Jabon De Baño Palmolive De 85gr",
-      "precio": 945,
+      "precio": 965,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/712bb13c1a2475d7.jpg",
       "id": "1489"
     },
     {
       "nombre": "Jabon De Baño Protex De Avena 110gr",
-      "precio": 1415,
+      "precio": 1440,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/67f21b0e4ab89c11.jpg",
       "id": "1326"
     },
@@ -1362,7 +1374,7 @@
     {
       "nombre": "Jabon De Baño Rexona Avena 120gr",
       "precio": 1165,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/28f1d09610edb665.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "1340"
     },
     {
@@ -1397,79 +1409,79 @@
     },
     {
       "nombre": "Jabon En Polvo Alive Blanco Total 500gr",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5f8176164df1027a.jpg",
       "id": "236"
     },
     {
       "nombre": "Jabon En Polvo Alive Blancura Total 1kg",
-      "precio": 2010,
+      "precio": 2030,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c8bfcefc3a857c4e.jpg",
       "id": "1207"
     },
     {
       "nombre": "Jabón En Polvo Alive Blanqueador 1kg",
-      "precio": 2010,
+      "precio": 2030,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8068df7a3f3a141e.jpg",
       "id": "1215"
     },
     {
       "nombre": "Jabon En polvo Alive Blanqueador 500gr",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0d73f3906fe761fa.jpg",
       "id": "1255"
     },
     {
       "nombre": "Jabon En Polvo Alive De Bebe 500gr",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/dc166622913c7d33.jpg",
       "id": "1784"
     },
     {
       "nombre": "Jabon En Polvo Alive Especial Blanqueador 500gr",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b2a14b59bcc755f9.jpg",
       "id": "252"
     },
     {
       "nombre": "Jabón En Polvo Alive Floral 1kg",
-      "precio": 2010,
+      "precio": 2030,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4d8986d496d66476.jpg",
       "id": "1345"
     },
     {
       "nombre": "Jabon En Polvo Alive Floral 500 gr",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6a6942cf5ebb2392.jpg",
       "id": "1400"
     },
     {
       "nombre": "Jabon En Polvo Alive Fragancia Bebé 1kg",
-      "precio": 2010,
+      "precio": 2030,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a8be11150fd4783b.jpg",
       "id": "1714"
     },
     {
       "nombre": "Jabon En Polvo Alive limon 1 kg",
-      "precio": 2010,
+      "precio": 2030,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ed35f3468394ee77.jpg",
       "id": "1205"
     },
     {
       "nombre": "Jabon En Polvo Alive Limon 500gr",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/da72487435f9a83a.jpg",
       "id": "250"
     },
     {
       "nombre": "Jabon En Polvo Alive Suavizante 1kg",
-      "precio": 2010,
+      "precio": 2030,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/60933d1af7d0021e.jpg",
       "id": "1206"
     },
     {
       "nombre": "Jabon En Polvo Alive Suavizante 500gr",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7ae276e296fc3008.jpg",
       "id": "251"
     },
@@ -1493,27 +1505,27 @@
     },
     {
       "nombre": "Jabon En Polvo Frexco 900gr",
-      "precio": 1765,
+      "precio": 1791.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f18a52f44ce5c3d1.jpg",
       "id": "1808"
     },
     {
       "nombre": "Jabon En Polvo Frexco 900gr",
-      "precio": 1765,
+      "precio": 1791.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6340f800e4a969c6.jpg",
       "id": "1812"
     },
     {
-      "nombre": "Jabon En Polvo Frexco Limon 400gr",
-      "precio": 826.96,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b7f5861a0da5316d.jpg",
-      "id": "1895"
-    },
-    {
-      "nombre": "Jabon En Polvo Frexco Limon 900gr",
-      "precio": 1765,
+      "nombre": "Jabon En Polvo Frexco 900gr",
+      "precio": 1791.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cd1ae89cc1eb153e.jpg",
       "id": "1818"
+    },
+    {
+      "nombre": "Jabon En Polvo Frexco Limon 400gr",
+      "precio": 830.36,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b7f5861a0da5316d.jpg",
+      "id": "1895"
     },
     {
       "nombre": "Jabon En Polvo Frexco Todo Tipo De Ropa 400gr",
@@ -1523,7 +1535,7 @@
     },
     {
       "nombre": "Jabon En Polvo Frexco Todo Tipo De Ropa 900gr",
-      "precio": 1765,
+      "precio": 1791.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c4cf30745f307e31.jpg",
       "id": "1853"
     },
@@ -1547,25 +1559,25 @@
     },
     {
       "nombre": "Jabon En Polvo Las Llaves Limpieza Activa 900gr",
-      "precio": 2320,
+      "precio": 2340,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0e889ee0e833793c.jpg",
       "id": "1809"
     },
     {
       "nombre": "Jabon En Polvo Las Llaves Limpieza Activa 900gr",
-      "precio": 2320,
+      "precio": 2340,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b7e467aa534a6a13.jpg",
       "id": "1820"
     },
     {
       "nombre": "Jabon En Polvo Las Llaves Limpieza Activa Citrico 400Gr",
-      "precio": 1050,
+      "precio": 1070,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7c4293d3f49a1476.jpg",
       "id": "1692"
     },
     {
       "nombre": "Jabon En Polvo Las Llaves Limpieza Activa Floral 400gr",
-      "precio": 1050,
+      "precio": 1070,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6acf97c839765069.jpg",
       "id": "1693"
     },
@@ -1601,13 +1613,13 @@
     },
     {
       "nombre": "Jabon Panela Extra Limpieza 250gr",
-      "precio": 960,
+      "precio": 970,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/948d71217f25c351.jpg",
       "id": "418"
     },
     {
       "nombre": "Jabon Panela Fresca Fragancia 160gr",
-      "precio": 910,
+      "precio": 930,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9d2692d0f7195ec2.jpg",
       "id": "256"
     },
@@ -1661,13 +1673,13 @@
     },
     {
       "nombre": "Jugo Natulac Kids 200ml",
-      "precio": 540,
+      "precio": 550,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ef6ad978f93433e9.jpg",
       "id": "1815"
     },
     {
       "nombre": "Jugo Natulac Pera 200ml",
-      "precio": 540,
+      "precio": 550,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cd19e91b59ae097f.jpg",
       "id": "539"
     },
@@ -1727,25 +1739,25 @@
     },
     {
       "nombre": "Leche Condensada Maita 340gr",
-      "precio": 1299.95,
+      "precio": 1315,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0488d117661b83a1.jpg",
       "id": "1092"
     },
     {
       "nombre": "Leche Condensada Maita 340gr",
-      "precio": 1299.95,
+      "precio": 1315,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/462fc535d72b1e37.jpg",
       "id": "1514"
     },
     {
       "nombre": "Leche Condensada Natulac 380ml",
-      "precio": 1655,
+      "precio": 1665,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/42beaf743bb6d625.jpg",
       "id": "709"
     },
     {
       "nombre": "Leche Descremada Purisima 1lt",
-      "precio": 2115,
+      "precio": 2130,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e216bcb9b715f947.jpg",
       "id": "710"
     },
@@ -1757,31 +1769,31 @@
     },
     {
       "nombre": "Leche Liquida Deslactosada Tunal 1lt",
-      "precio": 2280,
+      "precio": 2290,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/affc0e2e5228aaa0.jpg",
       "id": "1485"
     },
     {
       "nombre": "LECHE LIQUIDA FRESCA 900 ML",
-      "precio": 1730,
+      "precio": 1745,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f6b44375e6417fc6.jpg",
       "id": "1893"
     },
     {
       "nombre": "Leche Liquida San Simon 1 lt",
-      "precio": 1995,
+      "precio": 2010,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2f4a9b3456328d0a.jpg",
       "id": "1405"
     },
     {
       "nombre": "Leche Montaña Fresca 400gr",
-      "precio": 3150,
+      "precio": 3160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a3b7c28494ec4f0a.jpg",
       "id": "1492"
     },
     {
       "nombre": "Leche Purisima Completa 1 Lt",
-      "precio": 2165,
+      "precio": 2175,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/70f9edf65ef9947a.jpg",
       "id": "713"
     },
@@ -1793,37 +1805,37 @@
     },
     {
       "nombre": "Leche Vallelac 375gr",
-      "precio": 3950,
+      "precio": 3970,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8d8670cd740e1260.jpg",
       "id": "1447"
     },
     {
       "nombre": "Lentejas D´ Vita 400gr",
-      "precio": 805,
+      "precio": 755,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/61a580f16e4df264.jpg",
       "id": "1129"
     },
     {
       "nombre": "Lentejas El Maizalito 400gr",
-      "precio": 848.9,
+      "precio": 857,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "719"
     },
     {
       "nombre": "Lentejas Pesada",
-      "precio": 810,
+      "precio": 830,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b82845c8c9b6eeb1.jpg",
       "id": "1078"
     },
     {
       "nombre": "Lentejas RP",
-      "precio": 1620,
+      "precio": 1660,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/923108b23f6463dc.jpg",
       "id": "1771"
     },
     {
       "nombre": "Limpiador De Pocetas Mas 360ml",
-      "precio": 2780,
+      "precio": 2795,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/10a294c30ce87bce.jpg",
       "id": "1121"
     },
@@ -1859,37 +1871,37 @@
     },
     {
       "nombre": "Maizina Americana 200gr",
-      "precio": 1399.5,
+      "precio": 1410,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/dfc53662534cac95.jpg",
       "id": "686"
     },
     {
       "nombre": "Maizoritos Azucarados 240gr",
-      "precio": 2540,
+      "precio": 2560,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b7d80ac45979e95b.jpg",
       "id": "691"
     },
     {
       "nombre": "Maizoritos Bolsa Normal 300gr",
-      "precio": 2430,
+      "precio": 2450,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/58cfd326db70a908.jpg",
       "id": "689"
     },
     {
       "nombre": "Maizoritos Fruty Aros 240gr",
-      "precio": 2540,
+      "precio": 2560,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/552edc08f4a7f77a.jpg",
       "id": "690"
     },
     {
       "nombre": "Manteca De Cerdo Tinucci 430g",
-      "precio": 3960,
+      "precio": 3980,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0219189ff903fff5.jpg",
       "id": "1880"
     },
     {
       "nombre": "MANZANA VERDE C: 113",
-      "precio": 680.86,
+      "precio": 724,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e00e23bd277e680a.jpg",
       "id": "1704"
     },
@@ -1907,19 +1919,19 @@
     },
     {
       "nombre": "Margarina Mavesa 1kg",
-      "precio": 4410,
+      "precio": 4440,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/07e65f66d9f8f3db.jpg",
       "id": "1816"
     },
     {
       "nombre": "Margarina Mavesa 250 gr",
-      "precio": 1325,
+      "precio": 1330,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/77849d428695c4e1.jpg",
       "id": "1069"
     },
     {
       "nombre": "Margarina Mavesa Normal 500gr",
-      "precio": 2375,
+      "precio": 2385,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6b63695df016fad6.jpg",
       "id": "1085"
     },
@@ -1937,19 +1949,19 @@
     },
     {
       "nombre": "Margarina Rendidora 400gr",
-      "precio": 1677.12,
+      "precio": 1686.65,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e0d281d57f2df836.jpg",
       "id": "1072"
     },
     {
       "nombre": "MATERO #02",
-      "precio": 600,
+      "precio": 710,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/909301bcdaa85114.jpg",
       "id": "1775"
     },
     {
       "nombre": "Matero #03",
-      "precio": 632.53,
+      "precio": 635.12,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7e3584e695acdd27.jpg",
       "id": "1755"
     },
@@ -1961,13 +1973,13 @@
     },
     {
       "nombre": "MATERO #05",
-      "precio": 1960,
+      "precio": 1950,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9c17c2a3cd1db844.jpg",
       "id": "1615"
     },
     {
       "nombre": "MATERO #06",
-      "precio": 3774.91,
+      "precio": 4046.54,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2705e70e7bd857cc.jpg",
       "id": "1790"
     },
@@ -1991,7 +2003,7 @@
     },
     {
       "nombre": "MATERO #4",
-      "precio": 1235,
+      "precio": 1235.05,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d2bb4e8b032ca37e.jpg",
       "id": "1609"
     },
@@ -2002,6 +2014,12 @@
       "id": "1614"
     },
     {
+      "nombre": "Max Hogar Esponja Acero Inoxidable",
+      "precio": 1215.85,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4b0b2ceb84ddb18d.jpg",
+      "id": "1720"
+    },
+    {
       "nombre": "Mayonesa Kemy 190gr",
       "precio": 1195,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/783c85d200c841c4.jpg",
@@ -2009,7 +2027,7 @@
     },
     {
       "nombre": "Mayonesa Kemy 445gr",
-      "precio": 2350,
+      "precio": 2370,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/baf34f032824375a.jpg",
       "id": "1074"
     },
@@ -2027,7 +2045,7 @@
     },
     {
       "nombre": "Mayonesa La Especial 445gr",
-      "precio": 2195,
+      "precio": 2210,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/77210d8b9e60b243.jpg",
       "id": "1532"
     },
@@ -2075,13 +2093,13 @@
     },
     {
       "nombre": "Mentol Avivir 30gr",
-      "precio": 1815,
+      "precio": 1830,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5e80b3520c88d3a4.jpg",
       "id": "697"
     },
     {
       "nombre": "Mezcla Cachapa Pan 500gr",
-      "precio": 2470,
+      "precio": 2490,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7f168cf411c90b2d.jpg",
       "id": "699"
     },
@@ -2129,25 +2147,25 @@
     },
     {
       "nombre": "Mortadela Alpro 400gr",
-      "precio": 1175,
+      "precio": 1110,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7a9176777419ac21.jpg",
       "id": "1295"
     },
     {
       "nombre": "Mortadela Alpro 900gr",
-      "precio": 2485,
+      "precio": 2420,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/026b6d7c81c9bb43.jpg",
       "id": "994"
     },
     {
       "nombre": "Mortadela Alpro Bologna 500gr",
-      "precio": 2080,
+      "precio": 2095,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0e3ef05b623fe1a6.jpg",
       "id": "1180"
     },
     {
       "nombre": "Mortadela Arichuna 1kl",
-      "precio": 2870,
+      "precio": 2890,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/588a6be3cf82b413.jpg",
       "id": "1414"
     },
@@ -2159,7 +2177,7 @@
     },
     {
       "nombre": "Mortadela Plumrose 1kl",
-      "precio": 2395.5,
+      "precio": 2420,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/94829340ab076462.jpg",
       "id": "806"
     },
@@ -2177,37 +2195,43 @@
     },
     {
       "nombre": "Mostaza Eureka 285gr",
-      "precio": 1565,
+      "precio": 1575,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/33ad5168bc3a8f39.jpg",
       "id": "745"
     },
     {
       "nombre": "Multiuso Tulipan 1lt",
-      "precio": 2039.89,
+      "precio": 2031.99,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/399da8ca779e23b6.jpg",
       "id": "746"
     },
     {
       "nombre": "Multiuso Tulipan 500ml",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4f660c69c7acfea1.jpg",
       "id": "747"
     },
     {
+      "nombre": "Muñeco Grande",
+      "precio": 4520,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/acfaa299e0c00a43.jpg",
+      "id": "1753"
+    },
+    {
       "nombre": "Natilla Guaralac",
-      "precio": 2320,
+      "precio": 2340,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/468ea3519d441d07.jpg",
       "id": "807"
     },
     {
       "nombre": "Natilla La Vega",
-      "precio": 2110,
+      "precio": 2130,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2f7d858fa11843a2.jpg",
       "id": "809"
     },
     {
       "nombre": "Natys Zoo 250gr",
-      "precio": 918.96,
+      "precio": 922.73,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/26839f25d99808e6.jpg",
       "id": "1855"
     },
@@ -2261,37 +2285,37 @@
     },
     {
       "nombre": "Nutrisoy Lumalac 500gr",
-      "precio": 2590,
+      "precio": 2640,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/12f6cdc7ec545e8b.jpg",
       "id": "1660"
     },
     {
       "nombre": "Pan Arabe",
-      "precio": 1095,
+      "precio": 1110,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4bd4ce3d62671010.jpg",
       "id": "672"
     },
     {
       "nombre": "Pan Arabe Blanco",
-      "precio": 1095,
+      "precio": 1110,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f5c64c90e9400168.jpg",
       "id": "1897"
     },
     {
       "nombre": "Pan Arabe Integral",
-      "precio": 1095,
+      "precio": 1110,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d1e91e50a89c7f44.jpg",
       "id": "1459"
     },
     {
       "nombre": "Pan De Dios Azucarado",
-      "precio": 799,
+      "precio": 810,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/71aafcf1acdf1d42.jpg",
       "id": "1408"
     },
     {
       "nombre": "Pan De Guayaba",
-      "precio": 1085,
+      "precio": 1095,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fac513df601a96a6.jpg",
       "id": "810"
     },
@@ -2309,67 +2333,67 @@
     },
     {
       "nombre": "Pan De Sandwich Integral",
-      "precio": 1335,
+      "precio": 1345,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/220e09952a37e9f3.jpg",
       "id": "1366"
     },
     {
       "nombre": "Pan De Sandwich Nacional 500gr",
-      "precio": 1516.91,
+      "precio": 1550,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b452886270342c10.jpg",
       "id": "1261"
     },
     {
       "nombre": "Pan de Sandwich Vero Pan",
-      "precio": 1150,
+      "precio": 1160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6649da9aebbf49f5.jpg",
       "id": "1900"
     },
     {
       "nombre": "Pan De Sandwiche Grande",
-      "precio": 1335,
+      "precio": 1345,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/89eeaf3e94e9d537.jpg",
       "id": "675"
     },
     {
       "nombre": "Pan De Sandwiche Pequeño",
-      "precio": 1010,
+      "precio": 1020,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7141d6955722c1a8.jpg",
       "id": "676"
     },
     {
       "nombre": "Pan De Tunja Pequeño",
-      "precio": 799,
+      "precio": 810,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6482cc2f4f888cd1.jpg",
       "id": "678"
     },
     {
       "nombre": "Pañales Baby Finger Talla G *10",
-      "precio": 3750,
+      "precio": 3950,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2cdde81590c1d8a3.jpg",
       "id": "1580"
     },
     {
       "nombre": "Pañales Huggies Talla G",
-      "precio": 4520,
+      "precio": 4550,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7016a09543fd1521.jpg",
       "id": "1399"
     },
     {
       "nombre": "Panela Dulce Mamadela",
-      "precio": 956.9,
+      "precio": 975,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bf2879fda6df586a.jpg",
       "id": "1497"
     },
     {
       "nombre": "Papel Higiénico Alisoft 600 Hojas",
-      "precio": 1920,
+      "precio": 1940,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2ea8810e38d511d9.jpg",
       "id": "1678"
     },
     {
       "nombre": "Papel Higienico Rosal 400 Hojas",
-      "precio": 1640,
+      "precio": 1660,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a7312b2eb66a4a19.jpg",
       "id": "1566"
     },
@@ -2381,7 +2405,7 @@
     },
     {
       "nombre": "Papel Higiénico Rosal Plus 215 Hojas",
-      "precio": 665,
+      "precio": 670,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e101c8399c42b169.jpg",
       "id": "761"
     },
@@ -2417,31 +2441,31 @@
     },
     {
       "nombre": "Pasta Corta Capri Dedal 1kg",
-      "precio": 1291,
+      "precio": 1295,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8f5b8a19b3c3e12b.jpg",
       "id": "1254"
     },
     {
       "nombre": "Pasta Corta Capri Dedalito 1Kg",
-      "precio": 1291,
+      "precio": 1295,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "1439"
     },
     {
       "nombre": "Pasta Corta Capri Dedalito 1Kg",
-      "precio": 1291,
+      "precio": 1295,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/148b33192efad0d0.jpg",
       "id": "1600"
     },
     {
       "nombre": "Pasta Corta Capri Plumita 1kg",
-      "precio": 1291,
+      "precio": 1295,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/533fba356ae8d5ea.jpg",
       "id": "1431"
     },
     {
       "nombre": "Pasta Corta Capri Tornillo 1kg",
-      "precio": 1291,
+      "precio": 1295,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d3e2bcbcfe1f2f72.jpg",
       "id": "1216"
     },
@@ -2453,37 +2477,37 @@
     },
     {
       "nombre": "Pasta Corta Especial Dedal 1kg",
-      "precio": 1291,
+      "precio": 1296.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6d62f7f0ed246192.jpg",
       "id": "561"
     },
     {
       "nombre": "Pasta Corta Especial Dedalito 1kg",
-      "precio": 1291,
+      "precio": 1296.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7c494a103541c5f2.jpg",
       "id": "562"
     },
     {
       "nombre": "Pasta Corta Especial Macarron 1kg",
-      "precio": 1291,
+      "precio": 1296.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c374263a61af358f.jpg",
       "id": "1253"
     },
     {
       "nombre": "Pasta Corta Especial Pluma 1kg",
-      "precio": 1291,
+      "precio": 1296.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a4816901eea5f360.jpg",
       "id": "560"
     },
     {
       "nombre": "Pasta Corta Especial Rigatone 1kg",
-      "precio": 1291,
+      "precio": 1296.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/dc22019826ac1512.jpg",
       "id": "432"
     },
     {
       "nombre": "Pasta Corta Especial Tornillo 1kg",
-      "precio": 1291,
+      "precio": 1296.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4de4e171b38a00e1.jpg",
       "id": "431"
     },
@@ -2537,7 +2561,7 @@
     },
     {
       "nombre": "Pasta Especial Corta Coditos 1 kg",
-      "precio": 1291,
+      "precio": 1296.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/51b0a7a013b4474f.jpg",
       "id": "1214"
     },
@@ -2567,13 +2591,13 @@
     },
     {
       "nombre": "Pasta Larga Capri Vermicelli 1kg",
-      "precio": 1072,
+      "precio": 1076,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a84e26af810078ff.jpg",
       "id": "1199"
     },
     {
       "nombre": "Pasta Larga Especial 1kg",
-      "precio": 1072,
+      "precio": 1078,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/3e80b58c320eda20.jpg",
       "id": "563"
     },
@@ -2597,49 +2621,49 @@
     },
     {
       "nombre": "Pastelitos De Arequipe",
-      "precio": 1695,
+      "precio": 1720,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c461ea54884d2bbf.jpg",
       "id": "1218"
     },
     {
       "nombre": "PASTICHO CAPRI DE 250G",
-      "precio": 1085,
+      "precio": 1099.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d0afacdbaea9384c.jpg",
       "id": "1658"
     },
     {
       "nombre": "Pasticho Ronco 250gr",
-      "precio": 1085,
+      "precio": 1099.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/91c07085762a9cb8.jpg",
       "id": "1136"
     },
     {
       "nombre": "Pepito Cheez Pek 75gr",
-      "precio": 801.9,
+      "precio": 804,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/21ef41805dc4caaf.jpg",
       "id": "762"
     },
     {
       "nombre": "Pepito Cheez Pek Picante 75gr",
-      "precio": 801.9,
+      "precio": 804,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e482650f7558f7b5.jpg",
       "id": "763"
     },
     {
       "nombre": "Pepito Ostis De 100gr",
-      "precio": 705,
+      "precio": 710,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2433b0cdb10fee43.jpg",
       "id": "1301"
     },
     {
       "nombre": "Pepitona Margarita 140gr",
-      "precio": 1950,
+      "precio": 1970,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a8f58ed62006d0a0.jpg",
       "id": "765"
     },
     {
       "nombre": "PERAS",
-      "precio": 586,
+      "precio": 547,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e7b6cfbeb86f7f08.jpg",
       "id": "1523"
     },
@@ -2651,7 +2675,7 @@
     },
     {
       "nombre": "PERRARINA SUPER CAN ADULTO 500GR",
-      "precio": 1295,
+      "precio": 1300.32,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cf2250596dae4844.jpg",
       "id": "1706"
     },
@@ -2669,19 +2693,19 @@
     },
     {
       "nombre": "Platano MF",
-      "precio": 500,
+      "precio": 502.05,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a02d1e5dcb2ae040.jpg",
       "id": "1912"
     },
     {
       "nombre": "PLATOS",
-      "precio": 237.81,
+      "precio": 238.78,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/db81267381a81508.jpg",
       "id": "1613"
     },
     {
       "nombre": "POLLO ENTERO \"QUE POLLO\"",
-      "precio": 3800,
+      "precio": 3900,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ecab28d4914c6d7c.jpg",
       "id": "1924"
     },
@@ -2705,7 +2729,7 @@
     },
     {
       "nombre": "Prestobarba Allison",
-      "precio": 419.09,
+      "precio": 420.81,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a00ff824e9ad0c8d.jpg",
       "id": "1673"
     },
@@ -2735,43 +2759,43 @@
     },
     {
       "nombre": "Protectores Diarios MAKSIM",
-      "precio": 810,
+      "precio": 820,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7e3fa5405266bc5a.jpg",
       "id": "1746"
     },
     {
       "nombre": "Pulpa De Frutas",
-      "precio": 1075,
+      "precio": 1085,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6f23f6486032e67a.jpg",
       "id": "403"
     },
     {
       "nombre": "QUESO CLINEJA LACTEOS DON ALPIDIA 500G",
-      "precio": 3504.73,
+      "precio": 3519.12,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5c3acc25440fe487.jpg",
       "id": "1796"
     },
     {
       "nombre": "Queso Kg",
-      "precio": 6700,
+      "precio": 6740,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0ec9828b3156a196.jpg",
       "id": "404"
     },
     {
       "nombre": "Quinchoncho",
-      "precio": 995,
+      "precio": 1376.35,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/aa88fdebb2913356.jpg",
       "id": "405"
     },
     {
       "nombre": "Quinchoncho RP",
-      "precio": 1990,
+      "precio": 2752.7,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9a4df58019e2966b.jpg",
       "id": "1794"
     },
     {
       "nombre": "Reciclaje",
-      "precio": 2.24,
+      "precio": 2.25,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8b90457d736cf4b4.jpg",
       "id": "1710"
     },
@@ -2783,7 +2807,7 @@
     },
     {
       "nombre": "Refresco Glup Cola Negra 2 Lt",
-      "precio": 1030,
+      "precio": 1040,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c5c2e144a901c0b8.jpg",
       "id": "1091"
     },
@@ -2837,13 +2861,13 @@
     },
     {
       "nombre": "REGUERA VIVERES",
-      "precio": 1.92,
+      "precio": 1.93,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/57f44e00b7081e4a.jpg",
       "id": "1698"
     },
     {
       "nombre": "REMATE DE CAMBUR",
-      "precio": 203.64,
+      "precio": 204.47,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5f457e0d392b0faf.jpg",
       "id": "1798"
     },
@@ -2861,7 +2885,7 @@
     },
     {
       "nombre": "Rikesa 200gr",
-      "precio": 3620,
+      "precio": 3640,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/924bc8f57685ca8a.jpg",
       "id": "827"
     },
@@ -2873,7 +2897,7 @@
     },
     {
       "nombre": "Sal Bahia 1kg",
-      "precio": 790,
+      "precio": 805,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bd159c948973826d.jpg",
       "id": "1817"
     },
@@ -2891,13 +2915,13 @@
     },
     {
       "nombre": "Salsa China 150gr",
-      "precio": 1585,
+      "precio": 1595,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2c542fb0414805a0.jpg",
       "id": "831"
     },
     {
       "nombre": "Salsa De Tomate Monte Carmelo De 397gr",
-      "precio": 1155,
+      "precio": 1163.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8f60f96c7408ef6e.jpg",
       "id": "1638"
     },
@@ -2921,31 +2945,31 @@
     },
     {
       "nombre": "Salsa Fritz Cheddar Sobre 145gr",
-      "precio": 1340,
+      "precio": 1360,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f98f86f8a6dba46b.jpg",
       "id": "1655"
     },
     {
       "nombre": "Salsa Fritz Maiz Sobre 145gr",
-      "precio": 1340,
+      "precio": 1360,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/27b43d5366267e8c.jpg",
       "id": "1654"
     },
     {
       "nombre": "Salsa Fritz Picante 240gr",
-      "precio": 1840,
+      "precio": 1860,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6ae0fb02ec79d9cf.jpg",
       "id": "1103"
     },
     {
       "nombre": "Salsa Heinz 397gr",
-      "precio": 1845,
+      "precio": 1855,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/38581d7d180987df.jpg",
       "id": "837"
     },
     {
       "nombre": "Salsa Iberia Inglesa 150ml",
-      "precio": 1235,
+      "precio": 1245,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/987c5a6f235144b2.jpg",
       "id": "68"
     },
@@ -2957,7 +2981,7 @@
     },
     {
       "nombre": "Salsa Moncar 500gr",
-      "precio": 2171.17,
+      "precio": 2152.11,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e65ad72d070da4b0.jpg",
       "id": "842"
     },
@@ -2969,31 +2993,31 @@
     },
     {
       "nombre": "Salsa Tiquire Flores 397gr",
-      "precio": 1225,
+      "precio": 1235,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6d3afcd77c275592.jpg",
       "id": "845"
     },
     {
       "nombre": "Sardina Alvarigua Picante 170 gr",
-      "precio": 559.95,
+      "precio": 562.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/00909f18bd5f71af.jpg",
       "id": "1854"
     },
     {
       "nombre": "Sardina Alvarigua Tomate 170gr",
-      "precio": 559.95,
+      "precio": 562.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/73ebe1e414e2b6be.jpg",
       "id": "1728"
     },
     {
       "nombre": "Sardina Incosa En Aceite 170gr",
-      "precio": 554,
+      "precio": 562.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5a4299547ec6a071.jpg",
       "id": "408"
     },
     {
       "nombre": "Sardina Incosa Tomate 170gr",
-      "precio": 554,
+      "precio": 562.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8b097d05390c3c9d.jpg",
       "id": "395"
     },
@@ -3017,25 +3041,25 @@
     },
     {
       "nombre": "Sardinas Alvarigua En Aceite 170gr",
-      "precio": 559.95,
+      "precio": 562.95,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c8a4c03eecc8e03f.jpg",
       "id": "1729"
     },
     {
       "nombre": "Semillas Nutritivas Pan 500gr",
-      "precio": 2470,
+      "precio": 2490,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/3bad884ebb4b09bf.jpg",
       "id": "1105"
     },
     {
       "nombre": "Servilletas Z 160 Hojas",
-      "precio": 697.95,
+      "precio": 699.9,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e22f14870a7812fc.jpg",
       "id": "1240"
     },
     {
       "nombre": "Shampoo Alive Refrescante 350ml",
-      "precio": 2140,
+      "precio": 2160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/02ca33add2603145.jpg",
       "id": "1914"
     },
@@ -3082,6 +3106,12 @@
       "id": "1762"
     },
     {
+      "nombre": "Shampoo Johsons 300ml",
+      "precio": 2822.76,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ed7cfbc84466b315.jpg",
+      "id": "1927"
+    },
+    {
       "nombre": "Shampoo Sin Sal Camomila",
       "precio": 2420,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/20bd267779c57cec.jpg",
@@ -3089,13 +3119,13 @@
     },
     {
       "nombre": "SHAMPU ALIVE 350 ML",
-      "precio": 2140,
+      "precio": 2160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8e51dc0fb01ae04e.jpg",
       "id": "1573"
     },
     {
       "nombre": "SHAMPU ALIVE 350 ML",
-      "precio": 2140,
+      "precio": 2160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fcc4f1d3bd44964e.jpg",
       "id": "1574"
     },
@@ -3125,67 +3155,67 @@
     },
     {
       "nombre": "SKALA 12 Em 1 (Duo)",
-      "precio": 5050,
+      "precio": 5075,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/16bf9a3f0deb89ec.jpg",
       "id": "1891"
     },
     {
       "nombre": "SKALA aguacate con oleo recino (Duo)",
-      "precio": 5050,
+      "precio": 5075,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b2bc2d2bbd7338f5.jpg",
       "id": "1902"
     },
     {
       "nombre": "SKALA Botânica Jaborandi (Duo)",
-      "precio": 5050,
+      "precio": 5075,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ccbda747b1a0540b.jpg",
       "id": "1890"
     },
     {
       "nombre": "Skala Brasil Babosa 1000g",
-      "precio": 5140,
+      "precio": 5160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/66ec14f7ed3857d8.jpg",
       "id": "1889"
     },
     {
       "nombre": "Skala Brasil Mais Cachos 1000g",
-      "precio": 5140,
+      "precio": 5160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c3610d80cc1a7925.jpg",
       "id": "1885"
     },
     {
       "nombre": "SKALA Brasil Mais Crespinhos 1000g",
-      "precio": 5140,
+      "precio": 5160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b2ab01d2b709b77a.jpg",
       "id": "1910"
     },
     {
       "nombre": "Skala Brasil Mais Lisos 1000g",
-      "precio": 5140,
+      "precio": 5160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/66e3b2cc4d3147f8.jpg",
       "id": "1887"
     },
     {
       "nombre": "Skala Brasil Potão do Amor 1000g",
-      "precio": 5140,
+      "precio": 5160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ca68eb9d2c3f2c36.jpg",
       "id": "1886"
     },
     {
       "nombre": "SKALA Expert #Mais Lisos (Duo)",
-      "precio": 5050,
+      "precio": 5075,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/21043158ac912f76.jpg",
       "id": "1892"
     },
     {
       "nombre": "SKALA EXPERT Bomba De Vitaminas (Duo)",
-      "precio": 5050,
+      "precio": 5075,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a3869b367015c052.jpg",
       "id": "1911"
     },
     {
       "nombre": "SKALA fruitastic! BANANA 1000g",
-      "precio": 5140,
+      "precio": 5160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e17f57776bb3ce17.jpg",
       "id": "1909"
     },
@@ -3197,19 +3227,19 @@
     },
     {
       "nombre": "Sopa Sobre Maggy 62gr",
-      "precio": 1249.5,
+      "precio": 1255,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5d7936ecf35869b9.jpg",
       "id": "868"
     },
     {
       "nombre": "SUAVISANTE DOWNY AMANECER 700ML",
-      "precio": 4190,
+      "precio": 4240,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ff5cde27f313729c.jpg",
       "id": "1466"
     },
     {
       "nombre": "Suavisante Downy Aroma Florarl 700 ml",
-      "precio": 4190,
+      "precio": 4240,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fd55bdcb68fe612e.jpg",
       "id": "1464"
     },
@@ -3239,61 +3269,61 @@
     },
     {
       "nombre": "Suavizante Suavitel Manzana 430ml",
-      "precio": 1612.03,
+      "precio": 1618.65,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/de29436444d1b64d.jpg",
       "id": "1915"
     },
     {
       "nombre": "Suavizante tulipan 1L",
-      "precio": 2250,
+      "precio": 2270,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/3ca965e7393d49c4.jpg",
       "id": "1260"
     },
     {
       "nombre": "Suavizante Tulipan 500ml",
-      "precio": 1130,
+      "precio": 1140,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5fecf49a916a3fae.jpg",
       "id": "1250"
     },
     {
       "nombre": "Suero Aliñado 850ml",
-      "precio": 1815,
+      "precio": 1850,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6db1fce66bbdff80.jpg",
       "id": "1661"
     },
     {
       "nombre": "Suero Guaralact 800ml",
-      "precio": 1325,
+      "precio": 1335,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f9f414dc6b731b6d.jpg",
       "id": "259"
     },
     {
       "nombre": "Suero Kasero 850gr",
-      "precio": 975,
+      "precio": 1035,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/56c737f80561c73c.jpg",
       "id": "1415"
     },
     {
       "nombre": "Suero KO Cremoso 850ml",
-      "precio": 1840,
+      "precio": 1850,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/de6bb6ba2324e9c8.jpg",
       "id": "1662"
     },
     {
       "nombre": "Suero KO Picante Con Vegetales 850ml",
-      "precio": 1840,
+      "precio": 1850,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e817922b581c370a.jpg",
       "id": "1724"
     },
     {
       "nombre": "Suero La Vega 800ml",
-      "precio": 830,
+      "precio": 840,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5912b4c07f07f10a.jpg",
       "id": "260"
     },
     {
       "nombre": "Suero Las Lajitas 1lt",
-      "precio": 1110,
+      "precio": 1120,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/07d7fb859ac526fc.jpg",
       "id": "261"
     },
@@ -3305,13 +3335,13 @@
     },
     {
       "nombre": "Tallarin La Especial 500gr",
-      "precio": 1140,
+      "precio": 1160,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/beb2f3438e5972f3.jpg",
       "id": "1154"
     },
     {
       "nombre": "Tamarindo",
-      "precio": 990,
+      "precio": 995.9,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cec1ab6dfc76fd9c.jpg",
       "id": "266"
     },
@@ -3323,7 +3353,7 @@
     },
     {
       "nombre": "TAZAS",
-      "precio": 265,
+      "precio": 271.11,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a447b46fdf39bb05.jpg",
       "id": "1612"
     },
@@ -3335,7 +3365,7 @@
     },
     {
       "nombre": "Toallas Sanitaria Alive Nocturna Extra Suave",
-      "precio": 935,
+      "precio": 945,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e47cf325e0369cc8.jpg",
       "id": "1592"
     },
@@ -3371,13 +3401,13 @@
     },
     {
       "nombre": "Toallin Paveca Rosal Towels",
-      "precio": 845.95,
+      "precio": 855.2,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/18c93772226318f0.jpg",
       "id": "940"
     },
     {
       "nombre": "Toallitas Húmedas OKI BASIC",
-      "precio": 1130,
+      "precio": 1140,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c16defd79fccd6e8.jpg",
       "id": "1666"
     },
@@ -3389,13 +3419,13 @@
     },
     {
       "nombre": "Toddy",
-      "precio": 2795,
+      "precio": 2820,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/78d44de7b2fab908.jpg",
       "id": "1135"
     },
     {
       "nombre": "TOMATE",
-      "precio": 1900,
+      "precio": 1501.47,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bb108a67187f4cfc.jpg",
       "id": "1528"
     },
@@ -3455,13 +3485,13 @@
     },
     {
       "nombre": "Vinagre Eureka 1Lt",
-      "precio": 1470,
+      "precio": 1480,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7f669bd2f6f3bc6b.jpg",
       "id": "948"
     },
     {
       "nombre": "Vinagre kepa 1lt",
-      "precio": 980,
+      "precio": 948.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ca2c384aec8a9f00.jpg",
       "id": "1333"
     },
@@ -3473,13 +3503,13 @@
     },
     {
       "nombre": "Vinagre Tiquire Florez 500ml",
-      "precio": 920,
+      "precio": 928.3,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/be486f48570cae38.jpg",
       "id": "951"
     },
     {
       "nombre": "Yogurt Guaralact 1.5Lt",
-      "precio": 3720,
+      "precio": 3750,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5dba68c763ea14f4.jpg",
       "id": "1694"
     }
