@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-11 03:02:46",
+  "fecha_actualizacion": "2026-12-12 03:02:51",
   "id_scheme": "api-v1",
   "total_productos": 585,
   "productos": [
@@ -107,7 +107,7 @@
     },
     {
       "nombre": "Ajo Rp",
-      "precio": 6066.94,
+      "precio": 6061,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ab086dd7c82c436b.jpg",
       "id": "1663"
     },
@@ -563,13 +563,13 @@
     },
     {
       "nombre": "Combo #01",
-      "precio": 512.09,
+      "precio": 510,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/00f64de8b7b53ca5.jpg",
       "id": "1791"
     },
     {
       "nombre": "Combo #02",
-      "precio": 637.61,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6a2771171b66e113.jpg",
       "id": "1748"
     },
@@ -875,7 +875,7 @@
     },
     {
       "nombre": "FACHADA PEQUEÑA",
-      "precio": 1867.64,
+      "precio": 1860,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2e329aa500f562e6.jpg",
       "id": "1616"
     },
@@ -1894,16 +1894,22 @@
       "id": "690"
     },
     {
-      "nombre": "Manteca De Cerdo Tinucci 430g",
-      "precio": 3980,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0219189ff903fff5.jpg",
-      "id": "1880"
+      "nombre": "Manteca De Cerdo Tinucci 430gr",
+      "precio": 3960,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/52a1c204aac39f74.jpg",
+      "id": "1811"
     },
     {
       "nombre": "MANZANA VERDE C: 113",
       "precio": 724,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e00e23bd277e680a.jpg",
       "id": "1704"
+    },
+    {
+      "nombre": "MANZANA VERDE C:125",
+      "precio": 683,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4daf01fe6e84c133.jpg",
+      "id": "1665"
     },
     {
       "nombre": "Manzanilla Mel Buen",
@@ -1961,7 +1967,7 @@
     },
     {
       "nombre": "Matero #03",
-      "precio": 635.12,
+      "precio": 710,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7e3584e695acdd27.jpg",
       "id": "1755"
     },
@@ -1979,7 +1985,7 @@
     },
     {
       "nombre": "MATERO #06",
-      "precio": 4046.54,
+      "precio": 4030,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2705e70e7bd857cc.jpg",
       "id": "1790"
     },
@@ -2003,7 +2009,7 @@
     },
     {
       "nombre": "MATERO #4",
-      "precio": 1235.05,
+      "precio": 1230,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d2bb4e8b032ca37e.jpg",
       "id": "1609"
     },
@@ -2766,7 +2772,7 @@
     {
       "nombre": "Pulpa De Frutas",
       "precio": 1085,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6f23f6486032e67a.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "403"
     },
     {
@@ -2864,12 +2870,6 @@
       "precio": 1.93,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/57f44e00b7081e4a.jpg",
       "id": "1698"
-    },
-    {
-      "nombre": "REMATE DE CAMBUR",
-      "precio": 204.47,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5f457e0d392b0faf.jpg",
-      "id": "1798"
     },
     {
       "nombre": "REMATE MF",
@@ -3353,7 +3353,7 @@
     },
     {
       "nombre": "TAZAS",
-      "precio": 271.11,
+      "precio": 250,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a447b46fdf39bb05.jpg",
       "id": "1612"
     },
@@ -3425,7 +3425,7 @@
     },
     {
       "nombre": "TOMATE",
-      "precio": 1501.47,
+      "precio": 1800,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bb108a67187f4cfc.jpg",
       "id": "1528"
     },
