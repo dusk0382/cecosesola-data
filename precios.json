@@ -1,7 +1,7 @@
 {
-  "fecha_actualizacion": "2026-12-12 03:02:51",
+  "fecha_actualizacion": "2026-12-13 01:48:45",
   "id_scheme": "api-v1",
-  "total_productos": 585,
+  "total_productos": 586,
   "productos": [
     {
       "nombre": "ABONO LIQUIDO",
@@ -17,7 +17,7 @@
     },
     {
       "nombre": "Aceite Agroil De 800ml",
-      "precio": 1792,
+      "precio": 1794,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4b7e087e0c24fcc1.jpg",
       "id": "1795"
     },
@@ -35,25 +35,25 @@
     },
     {
       "nombre": "Aceite el Rey 800ml",
-      "precio": 1792,
+      "precio": 1799.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "1882"
     },
     {
       "nombre": "Aceite Mazeite 1 Litro",
-      "precio": 4490,
+      "precio": 4410,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2302021e2dc4a0bf.jpg",
       "id": "280"
     },
     {
       "nombre": "Aceite Naturoil 850ml",
-      "precio": 2265,
+      "precio": 2272,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a5ed5c93cf5ee196.jpg",
       "id": "1565"
     },
     {
       "nombre": "Aceite Vatel 800 ml",
-      "precio": 2021.98,
+      "precio": 2035,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0e297bda27d9baa4.jpg",
       "id": "1740"
     },
@@ -95,7 +95,7 @@
     },
     {
       "nombre": "Afrecho 8 de Marzo",
-      "precio": 1390,
+      "precio": 1399.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d6d6c3d8c93b3247.jpg",
       "id": "285"
     },
@@ -155,7 +155,7 @@
     },
     {
       "nombre": "Arroz Doña Emilia 900gr",
-      "precio": 642,
+      "precio": 643.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/458a812fe18e2342.jpg",
       "id": "1446"
     },
@@ -167,7 +167,7 @@
     },
     {
       "nombre": "Arroz Kaly Superior 900gr",
-      "precio": 669.95,
+      "precio": 672,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/fb8f5f1c42993ee1.jpg",
       "id": "1850"
     },
@@ -233,7 +233,7 @@
     },
     {
       "nombre": "Atun Peñero Solido",
-      "precio": 2110,
+      "precio": 2130,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/70f19d9b44659ab4.jpg",
       "id": "298"
     },
@@ -263,7 +263,7 @@
     },
     {
       "nombre": "Azucar De Jesus 1kg",
-      "precio": 1025,
+      "precio": 1033,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f1560a4d18a95172.jpg",
       "id": "1637"
     },
@@ -275,13 +275,13 @@
     },
     {
       "nombre": "AZUCAR LA PASTORA 1kg",
-      "precio": 1140,
+      "precio": 1148.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1fcdb48ed49304b9.jpg",
       "id": "1432"
     },
     {
       "nombre": "Azucar La Pastora 1kg",
-      "precio": 1140,
+      "precio": 1148.5,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/07812fc9199135b2.jpg",
       "id": "306"
     },
@@ -317,7 +317,7 @@
     },
     {
       "nombre": "Cachitos *20",
-      "precio": 858,
+      "precio": 865.9,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a79d57937c2efcb4.jpg",
       "id": "309"
     },
@@ -341,7 +341,7 @@
     },
     {
       "nombre": "Cafe en Grano Dulce Amargo 250gr",
-      "precio": 2570,
+      "precio": 2590,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cc343469c63ec0ae.jpg",
       "id": "1521"
     },
@@ -380,12 +380,6 @@
       "precio": 2260,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7aac2c7b6c9ef4f8.jpg",
       "id": "310"
-    },
-    {
-      "nombre": "CAMBUR FRUTERIA",
-      "precio": 350,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/40c317435a396f61.jpg",
-      "id": "1843"
     },
     {
       "nombre": "Caraota Rojas Pesadas 1/2kg",
@@ -610,7 +604,7 @@
       "id": "1518"
     },
     {
-      "nombre": "Compota Heniz 186gr",
+      "nombre": "Compota Heniz Pera 186gr",
       "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/40930f9b9cdda4f9.jpg",
       "id": "1672"
@@ -1818,7 +1812,7 @@
     {
       "nombre": "Lentejas El Maizalito 400gr",
       "precio": 857,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/09b7cf9b45bc6d40.jpg",
       "id": "719"
     },
     {
@@ -2260,7 +2254,7 @@
       "id": "1675"
     },
     {
-      "nombre": "Nutribella Celulas Madre 24ml",
+      "nombre": "Nutribella Celulas Madre 27ml",
       "precio": 590,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4dda580a46b57eac.jpg",
       "id": "1147"
@@ -2334,7 +2328,7 @@
     {
       "nombre": "Pan De Perros Caliente",
       "precio": 1520,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ff7881eb36cd7e73.jpg",
       "id": "1377"
     },
     {
@@ -2454,7 +2448,7 @@
     {
       "nombre": "Pasta Corta Capri Dedalito 1Kg",
       "precio": 1295,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f6788a300491e69f.jpg",
       "id": "1439"
     },
     {
@@ -2772,7 +2766,7 @@
     {
       "nombre": "Pulpa De Frutas",
       "precio": 1085,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6f23f6486032e67a.jpg",
       "id": "403"
     },
     {
@@ -2872,10 +2866,22 @@
       "id": "1698"
     },
     {
+      "nombre": "REMATE DE CAMBUR",
+      "precio": 300,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5f457e0d392b0faf.jpg",
+      "id": "1798"
+    },
+    {
       "nombre": "REMATE MF",
-      "precio": 700,
+      "precio": 354,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c2525f98a6b7b378.jpg",
       "id": "1685"
+    },
+    {
+      "nombre": "REMATE PIÑA",
+      "precio": 600,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/84388a66034e3009.jpg",
+      "id": "1779"
     },
     {
       "nombre": "Rexona Limpieza Profunda",
