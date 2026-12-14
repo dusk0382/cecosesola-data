@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-13 01:48:45",
+  "fecha_actualizacion": "2026-12-14 01:34:46",
   "id_scheme": "api-v1",
   "total_productos": 586,
   "productos": [
@@ -1812,7 +1812,7 @@
     {
       "nombre": "Lentejas El Maizalito 400gr",
       "precio": 857,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/09b7cf9b45bc6d40.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "719"
     },
     {
@@ -2328,7 +2328,7 @@
     {
       "nombre": "Pan De Perros Caliente",
       "precio": 1520,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ff7881eb36cd7e73.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03.jpg",
       "id": "1377"
     },
     {
@@ -2867,13 +2867,13 @@
     },
     {
       "nombre": "REMATE DE CAMBUR",
-      "precio": 300,
+      "precio": 354,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5f457e0d392b0faf.jpg",
       "id": "1798"
     },
     {
       "nombre": "REMATE MF",
-      "precio": 354,
+      "precio": 650,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c2525f98a6b7b378.jpg",
       "id": "1685"
     },
