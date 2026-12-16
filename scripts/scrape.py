@@ -6,7 +6,7 @@ import os
 import hashlib
 import re
 import unicodedata
-from datetime import datetime
+from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
 from PIL import Image
 from io import BytesIO
@@ -18,6 +18,9 @@ URL = "https://precios.cecosesola.coop/"
 OUTPUT_JSON = "precios.json"
 IMAGES_DIR = "images"
 MANIFEST_FILE = "images_manifest.json"
+MIN_PRODUCTOS = 400
+IMAGE_MAX_SIDE = 320
+IMAGE_QUALITY = 78
 
 # NUEVO: User-Agent global para consistencia
 USER_AGENT = "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -31,6 +34,37 @@ def cargar_manifest():
 def guardar_manifest(manifest):
     with open(MANIFEST_FILE, 'w') as f:
         json.dump(manifest, f)
+
+def limpiar_imagenes(manifest, productos, images_dir=IMAGES_DIR):
+    """Borra imágenes que ya no usa el catálogo y poda el manifiesto."""
+    referenciadas = set()
+    for producto in productos:
+        url = producto.get("imagen") or ""
+        if "/images/" in url:
+            referenciadas.add(url.rsplit("/", 1)[-1])
+    if os.path.isdir(images_dir):
+        for nombre in os.listdir(images_dir):
+            if nombre in referenciadas:
+                continue
+            ruta = os.path.join(images_dir, nombre)
+            if os.path.isfile(ruta):
+                os.remove(ruta)
+    return {k: v for k, v in manifest.items() if v in referenciadas}
+
+def validar_salida(output, min_productos=MIN_PRODUCTOS):
+    prods = output.get("productos") or []
+    if len(prods) < min_productos:
+        raise RuntimeError(f"el mirror trae solo {len(prods)} productos (mínimo {min_productos})")
+    if output.get("total_productos") != len(prods):
+        raise RuntimeError("total_productos no coincide con la lista")
+    if output.get("id_scheme") != "api-v1":
+        raise RuntimeError("id_scheme inválido")
+    ids = [p.get("id") for p in prods]
+    if any(not i for i in ids) or len(ids) != len(set(ids)):
+        raise RuntimeError("ids vacíos o duplicados")
+    if any(not (p.get("nombre") or "").strip() for p in prods):
+        raise RuntimeError("hay productos con nombre vacío")
+    return len(prods)
 
 def configurar_sesion_robusta():
     """NUEVO: Configura una sesión HTTP con reintentos automáticos y User-Agent"""
@@ -102,6 +136,8 @@ def cargar_productos_api(session):
             "norm": normalizar_nombre(nombre),
             "bs": bs,
         })
+    if not productos:
+        raise RuntimeError("la API no devolvió productos activos")
     print(f"  API: {len(productos)} productos activos, tasa {rate}")
     return productos
 
@@ -117,6 +153,7 @@ def asignar_ids_estables(productos, api_products):
         por_nombre.setdefault(p["norm"], []).append(p)
 
     usados = set()
+    con_api = 0
     for producto in productos:
         norm = normalizar_nombre(producto.get("nombre"))
         candidatos = por_nombre.get(norm, [])
@@ -129,6 +166,7 @@ def asignar_ids_estables(productos, api_products):
             )
             candidatos.remove(elegido)
             base = elegido["id"]
+            con_api += 1
         if not base:
             raw = norm + "|" + str(producto.get("imagen") or "")
             base = "name-" + hashlib.sha1(raw.encode()).hexdigest()[:20]
@@ -139,6 +177,11 @@ def asignar_ids_estables(productos, api_products):
             sufijo += 1
         usados.add(uid)
         producto["id"] = uid
+    if productos and con_api < len(productos) * 0.5:
+        raise RuntimeError(
+            f"la API oficial solo matcheó {con_api}/{len(productos)} productos; "
+            "no se publica el mirror para no cambiar los ids"
+        )
 
 def descargar_y_optimizar_imagen(producto, manifest, session):
     url = producto.get('imagen')
@@ -150,9 +193,10 @@ def descargar_y_optimizar_imagen(producto, manifest, session):
         return producto, es_nueva
 
     url_hash = hashlib.md5(url.encode()).hexdigest()
+    manifest_key = f"{url_hash}:{IMAGE_MAX_SIDE}"
 
-    if url_hash in manifest:
-        filename = manifest[url_hash]
+    if manifest_key in manifest:
+        filename = manifest[manifest_key]
         if os.path.exists(os.path.join(IMAGES_DIR, filename)):
             producto['imagen'] = f"https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/{filename}"
             return producto, es_nueva
@@ -169,17 +213,17 @@ def descargar_y_optimizar_imagen(producto, manifest, session):
                 bg.paste(img, mask=img.split()[-1] if img.mode == 'RGBA' else None)
                 img = bg
 
-            img.thumbnail((120, 120), Image.Resampling.LANCZOS)
+            img.thumbnail((IMAGE_MAX_SIDE, IMAGE_MAX_SIDE), Image.Resampling.LANCZOS)
 
             # Nombre por contenido/URL, sin el id del producto: el id viejo era
             # posicional y hacía que la URL de la misma foto cambiara en cada
             # reordenamiento del mirror.
-            filename = f"{url_hash[:16]}.jpg"
+            filename = f"{url_hash[:16]}_{IMAGE_MAX_SIDE}.jpg"
             filepath = os.path.join(IMAGES_DIR, filename)
-            img.save(filepath, "JPEG", quality=70, optimize=True)
+            img.save(filepath, "JPEG", quality=IMAGE_QUALITY, optimize=True)
 
             producto['imagen'] = f"https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/{filename}"
-            producto['_url_hash_nuevo'] = url_hash
+            producto['_manifest_key'] = manifest_key
             producto['_filename_nuevo'] = filename
             es_nueva = True
         else:
@@ -286,13 +330,9 @@ def main():
     session = configurar_sesion_robusta()
 
     print("\n🔗 Resolviendo ids estables con la API oficial...")
-    try:
-        api_products = cargar_productos_api(session)
-        asignar_ids_estables(productos_crudos, api_products)
-        print(f"  ✅ {len(productos_crudos)} productos de la PWA mapeados")
-    except Exception as e:
-        print(f"  ⚠️ API no disponible ({e}); usando hash estable nombre+imagen")
-        asignar_ids_estables(productos_crudos, [])
+    api_products = cargar_productos_api(session)
+    asignar_ids_estables(productos_crudos, api_products)
+    print(f"  ✅ {len(productos_crudos)} productos de la PWA mapeados")
     
     # En GitHub Actions (2 cores), ThreadPool tomará unos 6 workers. Ideal para no saturar.
     max_workers = min(10, os.cpu_count() + 4) 
@@ -305,9 +345,9 @@ def main():
             
             if es_nueva:
                 imagenes_nuevas += 1
-                manifest[prod_procesado['_url_hash_nuevo']] = prod_procesado['_filename_nuevo']
+                manifest[prod_procesado['_manifest_key']] = prod_procesado['_filename_nuevo']
                 print(f"    🆕 Descargada: {prod_procesado['_filename_nuevo']}")
-                del prod_procesado['_url_hash_nuevo']
+                del prod_procesado['_manifest_key']
                 del prod_procesado['_filename_nuevo']
                 
             if prod_procesado['imagen']:
@@ -318,14 +358,16 @@ def main():
     # Orden estable y legible; el id ya no es numérico.
     productos_finales.sort(key=lambda x: (normalizar_nombre(x['nombre']), x['id']))
 
+    manifest = limpiar_imagenes(manifest, productos_finales)
     guardar_manifest(manifest)
 
     output = {
-        "fecha_actualizacion": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "fecha_actualizacion": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
         "id_scheme": "api-v1",
         "total_productos": len(productos_finales),
         "productos": productos_finales
     }
+    validar_salida(output)
 
     with open(OUTPUT_JSON, 'w', encoding='utf-8') as f:
         json.dump(output, f, ensure_ascii=False, indent=2)

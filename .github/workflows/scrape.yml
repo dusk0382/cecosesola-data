@@ -24,30 +24,21 @@ jobs:
       
       - name: Install dependencies
         run: |
-          pip install playwright requests pillow
+          pip install -r requirements.txt
           playwright install chromium
       
       - name: Run scraper
         run: python scripts/scrape.py
 
-      - name: Validar ids del mirror
+      - name: Validar salida del mirror
         run: |
           python3 - <<'PY'
           import json, sys
+          sys.path.insert(0, 'scripts')
+          from scrape import validar_salida
           d = json.load(open('precios.json', encoding='utf-8'))
-          prods = d.get('productos', [])
-          ids = [p.get('id') for p in prods]
-          errores = []
-          if d.get('id_scheme') != 'api-v1':
-              errores.append('id_scheme ausente')
-          if len(ids) != len(set(ids)):
-              errores.append('ids duplicados')
-          if any(not (p.get('nombre') or '').strip() for p in prods):
-              errores.append('nombre vacio')
-          if errores:
-              print('; '.join(errores))
-              sys.exit(1)
-          print(f'OK: {len(prods)} productos con ids estables')
+          validar_salida(d)
+          print(f"OK: {len(d['productos'])} productos con ids estables")
           PY
       
       - name: Commit and push changes
