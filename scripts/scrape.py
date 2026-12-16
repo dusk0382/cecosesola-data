@@ -21,6 +21,7 @@ MANIFEST_FILE = "images_manifest.json"
 MIN_PRODUCTOS = 400
 IMAGE_MAX_SIDE = 480
 IMAGE_QUALITY = 80
+IMAGE_VERSION = "v3"
 
 # NUEVO: User-Agent global para consistencia
 USER_AGENT = "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -51,9 +52,41 @@ def limpiar_imagenes(manifest, productos, images_dir=IMAGES_DIR):
                 os.remove(ruta)
     return {k: v for k, v in manifest.items() if v in referenciadas}
 
+def es_fondo_blanco(rgb):
+    """True si el borde de la foto es casi todo blanco (foto de producto limpia)."""
+    w, h = rgb.size
+    pix = rgb.load()
+    total = 0
+    blancos = 0
+    def contar(x, y):
+        nonlocal total, blancos
+        r, g, b = pix[x, y]
+        total += 1
+        if r >= 232 and g >= 232 and b >= 232:
+            blancos += 1
+    for x in range(w):
+        contar(x, 0)
+        contar(x, h - 1)
+    for y in range(1, h - 1):
+        contar(0, y)
+        contar(w - 1, y)
+    return total > 0 and blancos / total >= 0.9
+
+def cubrir_cuadrado(rgb, max_side):
+    w, h = rgb.size
+    lado = min(w, h)
+    left = (w - lado) // 2
+    top = (h - lado) // 2
+    cuadrado = rgb.crop((left, top, left + lado, top + lado))
+    if cuadrado.size != (max_side, max_side):
+        cuadrado = cuadrado.resize((max_side, max_side), Image.Resampling.LANCZOS)
+    return cuadrado
+
 def recortar_y_centrar(img, max_side=IMAGE_MAX_SIDE):
-    """Recorta el fondo blanco, centra el producto y lo deja en un cuadrado."""
+    """Fondo blanco: recorta y centra. Fondo con color: llena el cuadrado."""
     rgb = img.convert("RGB")
+    if not es_fondo_blanco(rgb):
+        return cubrir_cuadrado(rgb, max_side)
     fondo = Image.new("RGB", rgb.size, (255, 255, 255))
     diff = ImageChops.difference(rgb, fondo).convert("L")
     bbox = diff.point(lambda p: 255 if p > 8 else 0).getbbox()
@@ -218,7 +251,7 @@ def descargar_y_optimizar_imagen(producto, manifest, session):
         return producto, es_nueva
 
     url_hash = hashlib.md5(url.encode()).hexdigest()
-    manifest_key = f"{url_hash}:{IMAGE_MAX_SIDE}"
+    manifest_key = f"{url_hash}:{IMAGE_MAX_SIDE}:{IMAGE_VERSION}"
 
     if manifest_key in manifest:
         filename = manifest[manifest_key]
@@ -243,7 +276,7 @@ def descargar_y_optimizar_imagen(producto, manifest, session):
             # Nombre por contenido/URL, sin el id del producto: el id viejo era
             # posicional y hacía que la URL de la misma foto cambiara en cada
             # reordenamiento del mirror.
-            filename = f"{url_hash[:16]}_{IMAGE_MAX_SIDE}.jpg"
+            filename = f"{url_hash[:16]}_{IMAGE_MAX_SIDE}_{IMAGE_VERSION}.jpg"
             filepath = os.path.join(IMAGES_DIR, filename)
             img.save(filepath, "JPEG", quality=IMAGE_QUALITY, optimize=True)
 

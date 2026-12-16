@@ -72,6 +72,22 @@ class ScrapeTest(unittest.TestCase):
         self.assertLessEqual(abs((top + bottom) / 2 - 100), 3)
         self.assertGreater(right - left, 140)
 
+    def test_fondo_de_color_llena_el_cuadrado_sin_poner_bordes_blancos(self):
+        img = Image.new("RGB", (300, 200), (20, 80, 180))
+        ImageDraw.Draw(img).rectangle((120, 60, 180, 140), fill=(220, 30, 30))
+        self.assertFalse(scrape.es_fondo_blanco(img))
+        salida = scrape.recortar_y_centrar(img, 200)
+        self.assertEqual((200, 200), salida.size)
+        self.assertEqual((20, 80, 180), salida.getpixel((0, 0)))
+        self.assertEqual((20, 80, 180), salida.getpixel((199, 199)))
+
+    def test_fondo_blanco_con_adornos_en_el_borde_se_trata_como_grafico(self):
+        img = Image.new("RGB", (300, 200), (255, 255, 255))
+        draw = ImageDraw.Draw(img)
+        draw.rectangle((0, 0, 80, 80), fill=(240, 120, 20))
+        draw.rectangle((220, 120, 299, 199), fill=(40, 160, 80))
+        self.assertFalse(scrape.es_fondo_blanco(img))
+
     def test_limpiar_imagenes_borra_no_referenciadas_y_poda_manifest(self):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "usada.jpg").write_bytes(b"x")
