@@ -8,7 +8,7 @@ import re
 import unicodedata
 from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
-from PIL import Image
+from PIL import Image, ImageChops
 from io import BytesIO
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from requests.adapters import HTTPAdapter
@@ -19,8 +19,8 @@ OUTPUT_JSON = "precios.json"
 IMAGES_DIR = "images"
 MANIFEST_FILE = "images_manifest.json"
 MIN_PRODUCTOS = 400
-IMAGE_MAX_SIDE = 320
-IMAGE_QUALITY = 78
+IMAGE_MAX_SIDE = 480
+IMAGE_QUALITY = 80
 
 # NUEVO: User-Agent global para consistencia
 USER_AGENT = "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -50,6 +50,31 @@ def limpiar_imagenes(manifest, productos, images_dir=IMAGES_DIR):
             if os.path.isfile(ruta):
                 os.remove(ruta)
     return {k: v for k, v in manifest.items() if v in referenciadas}
+
+def recortar_y_centrar(img, max_side=IMAGE_MAX_SIDE):
+    """Recorta el fondo blanco, centra el producto y lo deja en un cuadrado."""
+    rgb = img.convert("RGB")
+    fondo = Image.new("RGB", rgb.size, (255, 255, 255))
+    diff = ImageChops.difference(rgb, fondo).convert("L")
+    bbox = diff.point(lambda p: 255 if p > 8 else 0).getbbox()
+    if bbox:
+        left, top, right, bottom = bbox
+        pad_x = int((right - left) * 0.06)
+        pad_y = int((bottom - top) * 0.06)
+        rgb = rgb.crop((
+            max(0, left - pad_x),
+            max(0, top - pad_y),
+            min(rgb.width, right + pad_x),
+            min(rgb.height, bottom + pad_y),
+        ))
+    lado = max(rgb.size)
+    margen = max(2, int(lado * 0.03))
+    cuadrado = lado + margen * 2
+    lienzo = Image.new("RGB", (cuadrado, cuadrado), (255, 255, 255))
+    lienzo.paste(rgb, ((cuadrado - rgb.width) // 2, (cuadrado - rgb.height) // 2))
+    if cuadrado != max_side:
+        lienzo = lienzo.resize((max_side, max_side), Image.Resampling.LANCZOS)
+    return lienzo
 
 def validar_salida(output, min_productos=MIN_PRODUCTOS):
     prods = output.get("productos") or []
@@ -213,7 +238,7 @@ def descargar_y_optimizar_imagen(producto, manifest, session):
                 bg.paste(img, mask=img.split()[-1] if img.mode == 'RGBA' else None)
                 img = bg
 
-            img.thumbnail((IMAGE_MAX_SIDE, IMAGE_MAX_SIDE), Image.Resampling.LANCZOS)
+            img = recortar_y_centrar(img, IMAGE_MAX_SIDE)
 
             # Nombre por contenido/URL, sin el id del producto: el id viejo era
             # posicional y hacía que la URL de la misma foto cambiara en cada

@@ -4,6 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from PIL import Image, ImageChops, ImageDraw
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import scrape  # noqa: E402
 
@@ -54,6 +56,21 @@ class ScrapeTest(unittest.TestCase):
                 {"total_productos": 400, "id_scheme": "api-v1", "productos": productos}
             ),
         )
+
+    def test_recortar_y_centrar_deja_cuadrado_y_producto_centrado(self):
+        img = Image.new("RGB", (300, 300), (255, 255, 255))
+        ImageDraw.Draw(img).rectangle((20, 30, 80, 70), fill=(0, 0, 0))
+        salida = scrape.recortar_y_centrar(img, 200)
+        self.assertEqual((200, 200), salida.size)
+        diff = ImageChops.difference(
+            salida, Image.new("RGB", salida.size, (255, 255, 255))
+        ).convert("L")
+        bbox = diff.point(lambda p: 255 if p > 8 else 0).getbbox()
+        self.assertIsNotNone(bbox)
+        left, top, right, bottom = bbox
+        self.assertLessEqual(abs((left + right) / 2 - 100), 3)
+        self.assertLessEqual(abs((top + bottom) / 2 - 100), 3)
+        self.assertGreater(right - left, 140)
 
     def test_limpiar_imagenes_borra_no_referenciadas_y_poda_manifest(self):
         with tempfile.TemporaryDirectory() as tmp:
