@@ -8,7 +8,7 @@ import re
 import unicodedata
 from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageFilter
 from io import BytesIO
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from requests.adapters import HTTPAdapter
@@ -21,7 +21,7 @@ MANIFEST_FILE = "images_manifest.json"
 MIN_PRODUCTOS = 400
 IMAGE_MAX_SIDE = 480
 IMAGE_QUALITY = 80
-IMAGE_VERSION = "v5"
+IMAGE_VERSION = "v6"
 
 # NUEVO: User-Agent global para consistencia
 USER_AGENT = "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -72,11 +72,17 @@ def es_fondo_blanco(rgb):
         contar(w - 1, y)
     return total > 0 and blancos / total >= 0.75
 
+def fondo_suave(rgb, max_side):
+    mini = rgb.resize((12, 12), Image.Resampling.BILINEAR)
+    fondo = mini.resize((max_side, max_side), Image.Resampling.BICUBIC)
+    return fondo.filter(ImageFilter.GaussianBlur(radius=max(6, max_side // 60)))
+
 def recortar_y_centrar(img, max_side=IMAGE_MAX_SIDE):
     """Quita el blanco exterior y adapta el contenido a un cuadrado.
 
-    Fondo blanco: recorta, centra y rellena con blanco. Fondo de color: estira
-    la imagen al cuadrado para no dejar franjas ni duplicar el fondo.
+    Fondo blanco: recorta, centra y rellena con blanco. Fondo de color casi
+    cuadrado: estira un poco. Fondo de color muy alargado: mantiene el producto
+    sin deformar sobre un fondo de color suave, sin duplicar objetos.
     """
     rgb = img.convert("RGB")
     fondo = Image.new("RGB", rgb.size, (255, 255, 255))
@@ -87,7 +93,17 @@ def recortar_y_centrar(img, max_side=IMAGE_MAX_SIDE):
     left, top, right, bottom = bbox
     tight = rgb.crop(bbox)
     if not es_fondo_blanco(tight):
-        return tight.resize((max_side, max_side), Image.Resampling.LANCZOS)
+        aspecto = tight.width / tight.height
+        if 0.88 <= aspecto <= 1.14:
+            return tight.resize((max_side, max_side), Image.Resampling.LANCZOS)
+        lienzo = fondo_suave(tight, max_side)
+        limite = int(max_side * 0.94)
+        escala = min(limite / tight.width, limite / tight.height)
+        ancho = max(1, round(tight.width * escala))
+        alto = max(1, round(tight.height * escala))
+        primer_plano = tight.resize((ancho, alto), Image.Resampling.LANCZOS)
+        lienzo.paste(primer_plano, ((max_side - ancho) // 2, (max_side - alto) // 2))
+        return lienzo
     pad_x = int((right - left) * 0.08)
     pad_y = int((bottom - top) * 0.08)
     rgb = rgb.crop((

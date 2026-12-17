@@ -73,16 +73,30 @@ class ScrapeTest(unittest.TestCase):
         self.assertLessEqual(abs((top + bottom) / 2 - 100), 3)
         self.assertGreater(bottom - top, 150)
 
-    def test_fondo_de_color_con_barras_blancas_no_deja_barras_ni_recorta(self):
+    def test_fondo_de_color_casi_cuadrado_se_estira_sin_barras(self):
         img = Image.new("RGB", (300, 200), (255, 255, 255))
-        ImageDraw.Draw(img).rectangle((70, 0, 230, 199), fill=(230, 120, 30))
+        ImageDraw.Draw(img).rectangle((75, 0, 225, 199), fill=(230, 120, 30))
+        salida = scrape.recortar_y_centrar(img, 200)
+        self.assertEqual((200, 200), salida.size)
+        self.assertEqual((230, 120, 30), salida.getpixel((0, 0)))
+        self.assertEqual((230, 120, 30), salida.getpixel((199, 199)))
+
+    def test_fondo_de_color_alargado_no_deforma_el_producto(self):
+        img = Image.new("RGB", (300, 200), (255, 255, 255))
+        draw = ImageDraw.Draw(img)
+        draw.rectangle((100, 0, 200, 199), fill=(20, 80, 180))
+        draw.rectangle((145, 0, 155, 199), fill=(230, 30, 30))
         salida = scrape.recortar_y_centrar(img, 200)
         self.assertEqual((200, 200), salida.size)
         borde = salida.getpixel((0, 0))
-        self.assertFalse(borde[0] >= 250 and borde[1] >= 250 and borde[2] >= 250)
-        self.assertGreater(borde[0], borde[2])
-        self.assertGreater(salida.getpixel((100, 4))[0], 180)
-        self.assertGreater(salida.getpixel((100, 195))[0], 180)
+        self.assertGreater(borde[2], borde[0])
+        # La línea roja central sigue siendo estrecha: no se estiró con la imagen.
+        rojos = sum(
+            1
+            for x in range(200)
+            if salida.getpixel((x, 100))[0] > 180 and salida.getpixel((x, 100))[2] < 90
+        )
+        self.assertLess(rojos, 30)
 
     def test_fondo_blanco_con_adornos_en_el_borde_se_trata_como_grafico(self):
         img = Image.new("RGB", (300, 200), (255, 255, 255))
