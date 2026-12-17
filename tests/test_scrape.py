@@ -57,11 +57,12 @@ class ScrapeTest(unittest.TestCase):
             ),
         )
 
-    def test_recortar_y_centrar_deja_cuadrado_y_producto_centrado(self):
+    def test_fondo_blanco_recorta_y_centra_producto_no_rectangular(self):
         img = Image.new("RGB", (300, 300), (255, 255, 255))
-        ImageDraw.Draw(img).rectangle((20, 30, 80, 70), fill=(0, 0, 0))
+        ImageDraw.Draw(img).ellipse((120, 80, 180, 220), fill=(40, 90, 160))
         salida = scrape.recortar_y_centrar(img, 200)
         self.assertEqual((200, 200), salida.size)
+        self.assertEqual((255, 255, 255), salida.getpixel((0, 0)))
         diff = ImageChops.difference(
             salida, Image.new("RGB", salida.size, (255, 255, 255))
         ).convert("L")
@@ -70,16 +71,19 @@ class ScrapeTest(unittest.TestCase):
         left, top, right, bottom = bbox
         self.assertLessEqual(abs((left + right) / 2 - 100), 3)
         self.assertLessEqual(abs((top + bottom) / 2 - 100), 3)
-        self.assertGreater(right - left, 140)
+        self.assertGreater(bottom - top, 150)
 
-    def test_fondo_de_color_llena_el_cuadrado_sin_poner_bordes_blancos(self):
-        img = Image.new("RGB", (300, 200), (20, 80, 180))
-        ImageDraw.Draw(img).rectangle((120, 60, 180, 140), fill=(220, 30, 30))
-        self.assertFalse(scrape.es_fondo_blanco(img))
+    def test_fondo_de_color_con_barras_blancas_no_deja_barras_ni_recorta(self):
+        img = Image.new("RGB", (300, 200), (255, 255, 255))
+        ImageDraw.Draw(img).rectangle((70, 0, 230, 199), fill=(230, 120, 30))
         salida = scrape.recortar_y_centrar(img, 200)
         self.assertEqual((200, 200), salida.size)
-        self.assertEqual((20, 80, 180), salida.getpixel((0, 0)))
-        self.assertEqual((20, 80, 180), salida.getpixel((199, 199)))
+        borde = salida.getpixel((0, 0))
+        self.assertFalse(borde[0] >= 250 and borde[1] >= 250 and borde[2] >= 250)
+        self.assertGreater(borde[0], borde[2])
+        # El contenido completo queda dentro: los bordes naranjas siguen presentes.
+        self.assertGreater(salida.getpixel((100, 4))[0], 180)
+        self.assertGreater(salida.getpixel((100, 195))[0], 180)
 
     def test_fondo_blanco_con_adornos_en_el_borde_se_trata_como_grafico(self):
         img = Image.new("RGB", (300, 200), (255, 255, 255))

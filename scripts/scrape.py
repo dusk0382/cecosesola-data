@@ -8,7 +8,7 @@ import re
 import unicodedata
 from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageFilter
 from io import BytesIO
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from requests.adapters import HTTPAdapter
@@ -21,7 +21,7 @@ MANIFEST_FILE = "images_manifest.json"
 MIN_PRODUCTOS = 400
 IMAGE_MAX_SIDE = 480
 IMAGE_QUALITY = 80
-IMAGE_VERSION = "v3"
+IMAGE_VERSION = "v4"
 
 # NUEVO: User-Agent global para consistencia
 USER_AGENT = "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -70,7 +70,7 @@ def es_fondo_blanco(rgb):
     for y in range(1, h - 1):
         contar(0, y)
         contar(w - 1, y)
-    return total > 0 and blancos / total >= 0.9
+    return total > 0 and blancos / total >= 0.75
 
 def cubrir_cuadrado(rgb, max_side):
     w, h = rgb.size
@@ -82,24 +82,42 @@ def cubrir_cuadrado(rgb, max_side):
         cuadrado = cuadrado.resize((max_side, max_side), Image.Resampling.LANCZOS)
     return cuadrado
 
+def fondo_desenfocado(rgb, max_side):
+    cover = cubrir_cuadrado(rgb, max_side)
+    return cover.filter(ImageFilter.GaussianBlur(radius=max(8, max_side // 24)))
+
 def recortar_y_centrar(img, max_side=IMAGE_MAX_SIDE):
-    """Fondo blanco: recorta y centra. Fondo con color: llena el cuadrado."""
+    """Quita el blanco exterior y adapta el contenido a un cuadrado.
+
+    Fondo blanco: recorta, centra y rellena con blanco. Fondo de color: mantiene
+    toda la imagen centrada sobre una versión desenfocada de sí misma para no
+    recortar el producto ni dejar franjas blancas.
+    """
     rgb = img.convert("RGB")
-    if not es_fondo_blanco(rgb):
-        return cubrir_cuadrado(rgb, max_side)
     fondo = Image.new("RGB", rgb.size, (255, 255, 255))
     diff = ImageChops.difference(rgb, fondo).convert("L")
     bbox = diff.point(lambda p: 255 if p > 8 else 0).getbbox()
-    if bbox:
-        left, top, right, bottom = bbox
-        pad_x = int((right - left) * 0.06)
-        pad_y = int((bottom - top) * 0.06)
-        rgb = rgb.crop((
-            max(0, left - pad_x),
-            max(0, top - pad_y),
-            min(rgb.width, right + pad_x),
-            min(rgb.height, bottom + pad_y),
-        ))
+    if not bbox:
+        return Image.new("RGB", (max_side, max_side), (255, 255, 255))
+    left, top, right, bottom = bbox
+    tight = rgb.crop(bbox)
+    if not es_fondo_blanco(tight):
+        lienzo = fondo_desenfocado(tight, max_side)
+        limite = int(max_side * 0.94)
+        escala = min(limite / tight.width, limite / tight.height)
+        ancho = max(1, round(tight.width * escala))
+        alto = max(1, round(tight.height * escala))
+        primer_plano = tight.resize((ancho, alto), Image.Resampling.LANCZOS)
+        lienzo.paste(primer_plano, ((max_side - ancho) // 2, (max_side - alto) // 2))
+        return lienzo
+    pad_x = int((right - left) * 0.08)
+    pad_y = int((bottom - top) * 0.08)
+    rgb = rgb.crop((
+        max(0, left - pad_x),
+        max(0, top - pad_y),
+        min(rgb.width, right + pad_x),
+        min(rgb.height, bottom + pad_y),
+    ))
     lado = max(rgb.size)
     margen = max(2, int(lado * 0.03))
     cuadrado = lado + margen * 2
