@@ -8,7 +8,7 @@ import re
 import unicodedata
 from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
-from PIL import Image, ImageChops, ImageFilter
+from PIL import Image, ImageChops
 from io import BytesIO
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from requests.adapters import HTTPAdapter
@@ -21,7 +21,7 @@ MANIFEST_FILE = "images_manifest.json"
 MIN_PRODUCTOS = 400
 IMAGE_MAX_SIDE = 480
 IMAGE_QUALITY = 80
-IMAGE_VERSION = "v4"
+IMAGE_VERSION = "v5"
 
 # NUEVO: User-Agent global para consistencia
 USER_AGENT = "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -72,26 +72,11 @@ def es_fondo_blanco(rgb):
         contar(w - 1, y)
     return total > 0 and blancos / total >= 0.75
 
-def cubrir_cuadrado(rgb, max_side):
-    w, h = rgb.size
-    lado = min(w, h)
-    left = (w - lado) // 2
-    top = (h - lado) // 2
-    cuadrado = rgb.crop((left, top, left + lado, top + lado))
-    if cuadrado.size != (max_side, max_side):
-        cuadrado = cuadrado.resize((max_side, max_side), Image.Resampling.LANCZOS)
-    return cuadrado
-
-def fondo_desenfocado(rgb, max_side):
-    cover = cubrir_cuadrado(rgb, max_side)
-    return cover.filter(ImageFilter.GaussianBlur(radius=max(8, max_side // 24)))
-
 def recortar_y_centrar(img, max_side=IMAGE_MAX_SIDE):
     """Quita el blanco exterior y adapta el contenido a un cuadrado.
 
-    Fondo blanco: recorta, centra y rellena con blanco. Fondo de color: mantiene
-    toda la imagen centrada sobre una versión desenfocada de sí misma para no
-    recortar el producto ni dejar franjas blancas.
+    Fondo blanco: recorta, centra y rellena con blanco. Fondo de color: estira
+    la imagen al cuadrado para no dejar franjas ni duplicar el fondo.
     """
     rgb = img.convert("RGB")
     fondo = Image.new("RGB", rgb.size, (255, 255, 255))
@@ -102,14 +87,7 @@ def recortar_y_centrar(img, max_side=IMAGE_MAX_SIDE):
     left, top, right, bottom = bbox
     tight = rgb.crop(bbox)
     if not es_fondo_blanco(tight):
-        lienzo = fondo_desenfocado(tight, max_side)
-        limite = int(max_side * 0.94)
-        escala = min(limite / tight.width, limite / tight.height)
-        ancho = max(1, round(tight.width * escala))
-        alto = max(1, round(tight.height * escala))
-        primer_plano = tight.resize((ancho, alto), Image.Resampling.LANCZOS)
-        lienzo.paste(primer_plano, ((max_side - ancho) // 2, (max_side - alto) // 2))
-        return lienzo
+        return tight.resize((max_side, max_side), Image.Resampling.LANCZOS)
     pad_x = int((right - left) * 0.08)
     pad_y = int((bottom - top) * 0.08)
     rgb = rgb.crop((

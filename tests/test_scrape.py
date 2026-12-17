@@ -81,7 +81,6 @@ class ScrapeTest(unittest.TestCase):
         borde = salida.getpixel((0, 0))
         self.assertFalse(borde[0] >= 250 and borde[1] >= 250 and borde[2] >= 250)
         self.assertGreater(borde[0], borde[2])
-        # El contenido completo queda dentro: los bordes naranjas siguen presentes.
         self.assertGreater(salida.getpixel((100, 4))[0], 180)
         self.assertGreater(salida.getpixel((100, 195))[0], 180)
 
