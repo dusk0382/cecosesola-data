@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-27 21:54:20",
+  "fecha_actualizacion": "2026-12-31 17:43:47",
   "id_scheme": "api-v1",
-  "total_productos": 596,
+  "total_productos": 603,
   "productos": [
     {
       "nombre": "ABONO LIQUIDO",
-      "precio": 2360,
+      "precio": 2383,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/dbe69745701eb24d_480_v6.jpg",
       "id": "1531"
     },
@@ -66,7 +66,7 @@
     {
       "nombre": "Aceituna Rellena La Giralda 200gr",
       "precio": 2140,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9568d62bb65884e1_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1543"
     },
     {
@@ -101,7 +101,7 @@
     },
     {
       "nombre": "AGUACATE",
-      "precio": 1200.96,
+      "precio": 1202.01,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/04c9e0c0670a1825_480_v6.jpg",
       "id": "1830"
     },
@@ -161,7 +161,7 @@
     },
     {
       "nombre": "Arroz Kaly Premium 900gr",
-      "precio": 910.73,
+      "precio": 911.53,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e6bcfcae134669f4_480_v6.jpg",
       "id": "1813"
     },
@@ -251,7 +251,7 @@
     },
     {
       "nombre": "Avena Don Jorge",
-      "precio": 780.55,
+      "precio": 781.24,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/05927dbeb1938b46_480_v6.jpg",
       "id": "299"
     },
@@ -305,8 +305,8 @@
     },
     {
       "nombre": "BOROJO",
-      "precio": 1311.05,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/93617b8f839d7508_480_v6.jpg",
+      "precio": 1312.2,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1829"
     },
     {
@@ -323,7 +323,7 @@
     },
     {
       "nombre": "Cactus",
-      "precio": 426.17,
+      "precio": 420,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d4c3e8be3f609532_480_v6.jpg",
       "id": "1750"
     },
@@ -449,7 +449,7 @@
     },
     {
       "nombre": "Cepillo Dental Kids Colgate",
-      "precio": 1650,
+      "precio": 1651.44,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/651e18a1719b5772_480_v6.jpg",
       "id": "1604"
     },
@@ -551,25 +551,25 @@
     },
     {
       "nombre": "Coletos de microfibra",
-      "precio": 2250,
+      "precio": 2251.97,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/55ac5c19f79868d0_480_v6.jpg",
       "id": "1894"
     },
     {
       "nombre": "Combo #01",
-      "precio": 515.38,
+      "precio": 510,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/00f64de8b7b53ca5_480_v6.jpg",
       "id": "1791"
     },
     {
       "nombre": "Combo #02",
-      "precio": 641.69,
+      "precio": 635,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6a2771171b66e113_480_v6.jpg",
       "id": "1748"
     },
     {
       "nombre": "COMBO #3",
-      "precio": 720.43,
+      "precio": 721.06,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1f20bbe4ceefba4f_480_v6.jpg",
       "id": "1610"
     },
@@ -620,6 +620,12 @@
       "precio": 690,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2a4526c0acca5e8c_480_v6.jpg",
       "id": "998"
+    },
+    {
+      "nombre": "Concha",
+      "precio": 900,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/67c935c452ddab2c_480_v6.jpg",
+      "id": "1942"
     },
     {
       "nombre": "Crema Arroz Mary 450gr",
@@ -707,7 +713,7 @@
     },
     {
       "nombre": "Crema Dental Kids Colgate 50gr",
-      "precio": 1650.43,
+      "precio": 1651.88,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9d9b9b4d739d187b_480_v6.jpg",
       "id": "1000"
     },
@@ -719,7 +725,7 @@
     },
     {
       "nombre": "Crema Galactic Triple Max 75gr",
-      "precio": 975,
+      "precio": 975.85,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1136d0735b671bad_480_v6.jpg",
       "id": "1496"
     },
@@ -821,13 +827,13 @@
     },
     {
       "nombre": "Desperdicio FG",
-      "precio": 316.25,
+      "precio": 316.53,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bb94ef5d8e90a155_480_v6.jpg",
       "id": "1756"
     },
     {
       "nombre": "Desperdicio Mf",
-      "precio": 277.47,
+      "precio": 277.71,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/416d448166afb4c6_480_v6.jpg",
       "id": "1587"
     },
@@ -869,7 +875,7 @@
     },
     {
       "nombre": "FACHADA PEQUEÑA",
-      "precio": 1879.6,
+      "precio": 1881.25,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2e329aa500f562e6_480_v6.jpg",
       "id": "1616"
     },
@@ -905,7 +911,7 @@
     },
     {
       "nombre": "Fosforo Refuego",
-      "precio": 138.84,
+      "precio": 138.96,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/193faa3cedd9d1fd_480_v6.jpg",
       "id": "1134"
     },
@@ -917,7 +923,7 @@
     },
     {
       "nombre": "Frijol Pico Negro Maizal 400gr",
-      "precio": 747.2,
+      "precio": 747.85,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0335923421159940_480_v6.jpg",
       "id": "1596"
     },
@@ -1092,7 +1098,7 @@
     {
       "nombre": "Gelatina Every Nigth 250gr",
       "precio": 2830,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/4cf306c7e0a72162_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1517"
     },
     {
@@ -1235,7 +1241,7 @@
     },
     {
       "nombre": "Hilo Pabilo",
-      "precio": 350,
+      "precio": 350.31,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a21c51af8d0de9ab_480_v6.jpg",
       "id": "1234"
     },
@@ -1368,7 +1374,7 @@
     {
       "nombre": "Jabon De Baño Rexona Avena 120gr",
       "precio": 1185,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/28f1d09610edb665_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1340"
     },
     {
@@ -1416,7 +1422,7 @@
     {
       "nombre": "Jabón En Polvo Alive Blanqueador 1kg",
       "precio": 2050,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8068df7a3f3a141e_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1215"
     },
     {
@@ -1445,7 +1451,7 @@
     },
     {
       "nombre": "Jabon En Polvo Alive Floral 500 gr",
-      "precio": 1030,
+      "precio": 1030.9,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6a6942cf5ebb2392_480_v6.jpg",
       "id": "1400"
     },
@@ -1458,7 +1464,7 @@
     {
       "nombre": "Jabon En Polvo Alive limon 1 kg",
       "precio": 2050,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ed35f3468394ee77_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1205"
     },
     {
@@ -1583,25 +1589,25 @@
     },
     {
       "nombre": "Jabon Panela Especial Jirafa Aloe Vera",
-      "precio": 865.23,
+      "precio": 865.98,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/015e70d91d013d5a_480_v6.jpg",
       "id": "257"
     },
     {
       "nombre": "Jabon Panela Especial Jirafa Bebe",
-      "precio": 865.23,
+      "precio": 865.98,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c38b96f1cab33a19_480_v6.jpg",
       "id": "258"
     },
     {
       "nombre": "Jabon Panela Especial Jirafa Especial Blancura",
-      "precio": 865.23,
+      "precio": 865.98,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7f3fc57d599152c6_480_v6.jpg",
       "id": "267"
     },
     {
       "nombre": "Jabon Panela Especial Jirafa limón",
-      "precio": 865.23,
+      "precio": 865.98,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8e42f405c19944a8_480_v6.jpg",
       "id": "1296"
     },
@@ -1673,13 +1679,13 @@
     },
     {
       "nombre": "Jugo Justy de Manzana 1.5Lts",
-      "precio": 912.95,
+      "precio": 913.75,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e424d0056c585c27_480_v6.jpg",
       "id": "1799"
     },
     {
       "nombre": "Jugo Justy Pera 1.5Lts",
-      "precio": 912.95,
+      "precio": 913.75,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1605aa2aca2083b8_480_v6.jpg",
       "id": "1800"
     },
@@ -1859,7 +1865,7 @@
     },
     {
       "nombre": "Luces Led Navidad Berniluz",
-      "precio": 1996.6,
+      "precio": 1998.34,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/269425f52357664f_480_v6.jpg",
       "id": "1881"
     },
@@ -1907,7 +1913,7 @@
     },
     {
       "nombre": "Manteca De Cerdo Tinucci 430gr",
-      "precio": 3990,
+      "precio": 3993.49,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/52a1c204aac39f74_480_v6.jpg",
       "id": "1811"
     },
@@ -1919,7 +1925,7 @@
     },
     {
       "nombre": "MANZANA VERDE C:125",
-      "precio": 690.18,
+      "precio": 690.78,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9a632150a09953b3_480_v6.jpg",
       "id": "1665"
     },
@@ -1955,7 +1961,7 @@
     },
     {
       "nombre": "Margarina Mirasol 454gr",
-      "precio": 1880.5,
+      "precio": 1882.14,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/46d8e92afeb728d1_480_v6.jpg",
       "id": "1569"
     },
@@ -1979,25 +1985,25 @@
     },
     {
       "nombre": "Matero #03",
-      "precio": 710,
+      "precio": 700,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7e3584e695acdd27_480_v6.jpg",
       "id": "1755"
     },
     {
       "nombre": "Matero #03 Bizcocho",
-      "precio": 625.5,
+      "precio": 626.05,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/7ca268ce4fb91ccb_480_v6.jpg",
       "id": "1747"
     },
     {
       "nombre": "MATERO #05",
-      "precio": 1950,
+      "precio": 2115,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/9c17c2a3cd1db844_480_v6.jpg",
       "id": "1615"
     },
     {
       "nombre": "MATERO #06",
-      "precio": 4030,
+      "precio": 4070,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/2705e70e7bd857cc_480_v6.jpg",
       "id": "1790"
     },
@@ -2009,7 +2015,7 @@
     },
     {
       "nombre": "MATERO #08",
-      "precio": 5530,
+      "precio": 5880,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d5d770b6f822a53c_480_v6.jpg",
       "id": "1862"
     },
@@ -2021,19 +2027,19 @@
     },
     {
       "nombre": "MATERO #4",
-      "precio": 1242.96,
+      "precio": 1235,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d2bb4e8b032ca37e_480_v6.jpg",
       "id": "1609"
     },
     {
       "nombre": "MATERO COLGANTE",
-      "precio": 1240,
+      "precio": 1235,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/1542f17d54e813fa_480_v6.jpg",
       "id": "1614"
     },
     {
       "nombre": "Max Hogar Esponja Acero Inoxidable",
-      "precio": 795,
+      "precio": 795.7,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/716ff1157d699311_480_v6.jpg",
       "id": "1720"
     },
@@ -2160,7 +2166,7 @@
     {
       "nombre": "Mortadela Alibal 500gr",
       "precio": 1455,
-      "imagen": "",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1187"
     },
     {
@@ -2218,6 +2224,12 @@
       "id": "745"
     },
     {
+      "nombre": "Mostaza Monte Carmelo de 300g",
+      "precio": 1400,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bbd4071529b6b998_480_v6.jpg",
+      "id": "1939"
+    },
+    {
       "nombre": "Multiuso Tulipan 1lt",
       "precio": 2070,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/399da8ca779e23b6_480_v6.jpg",
@@ -2249,7 +2261,7 @@
     },
     {
       "nombre": "Natys Zoo 250gr",
-      "precio": 930.75,
+      "precio": 931.56,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/328d03b1c70f2e41_480_v6.jpg",
       "id": "1855"
     },
@@ -2268,7 +2280,7 @@
     {
       "nombre": "Nutribela Cauterización 24ml",
       "precio": 605,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/abae6afb0b065cfb_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1936"
     },
     {
@@ -2472,7 +2484,7 @@
     {
       "nombre": "Pasta Corta Capri Dedalito 1Kg",
       "precio": 1305,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f6788a300491e69f_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1439"
     },
     {
@@ -2705,19 +2717,19 @@
     },
     {
       "nombre": "Perrarina Kanina bolsa 500gr",
-      "precio": 1716.37,
+      "precio": 1717.88,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/188480738158b31b_480_v6.jpg",
       "id": "1266"
     },
     {
       "nombre": "PERRARINA SUPER CAN ADULTO 500GR",
-      "precio": 1314.02,
+      "precio": 1315.17,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cf2250596dae4844_480_v6.jpg",
       "id": "1706"
     },
     {
       "nombre": "PERRARINA SUPER CAN CACHORRO 500gr",
-      "precio": 1416.14,
+      "precio": 1417.37,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/f90f1edc6c5b6cbe_480_v6.jpg",
       "id": "1267"
     },
@@ -2729,13 +2741,13 @@
     },
     {
       "nombre": "Platano MF",
-      "precio": 507.34,
+      "precio": 500.44,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ea53d09e4fb64de3_480_v6.jpg",
       "id": "1912"
     },
     {
       "nombre": "PLATOS",
-      "precio": 241.3,
+      "precio": 241.51,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/db81267381a81508_480_v6.jpg",
       "id": "1613"
     },
@@ -2759,7 +2771,7 @@
     },
     {
       "nombre": "POLLO ENTERO \"VALERA\"",
-      "precio": 4201.11,
+      "precio": 4200,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ec265da247108e54_480_v6.jpg",
       "id": "1923"
     },
@@ -2819,7 +2831,7 @@
     },
     {
       "nombre": "QUESO CLINEJA LACTEOS DON ALPIDIA 500G",
-      "precio": 3556.21,
+      "precio": 3559.32,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5c3acc25440fe487_480_v6.jpg",
       "id": "1796"
     },
@@ -2843,7 +2855,7 @@
     },
     {
       "nombre": "Reciclaje",
-      "precio": 2.27,
+      "precio": 2.28,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/8b90457d736cf4b4_480_v6.jpg",
       "id": "1710"
     },
@@ -2920,8 +2932,14 @@
       "id": "1698"
     },
     {
+      "nombre": "REMATE FRUTAS MF",
+      "precio": 500,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5f2fc662ec35a2c4_480_v6.jpg",
+      "id": "1686"
+    },
+    {
       "nombre": "REMATE MF",
-      "precio": 600,
+      "precio": 500,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c2525f98a6b7b378_480_v6.jpg",
       "id": "1685"
     },
@@ -2962,10 +2980,22 @@
       "id": "412"
     },
     {
+      "nombre": "salsa cheddar montecarmelo de 240g",
+      "precio": 2550,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/d30a171f6370469b_480_v6.jpg",
+      "id": "1941"
+    },
+    {
       "nombre": "Salsa China 150gr",
       "precio": 1620,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/322ab7ae8201e56b_480_v6.jpg",
       "id": "831"
+    },
+    {
+      "nombre": "salsa de maiz monte carmelo 240g",
+      "precio": 2550,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/0e808bca75301de9_480_v6.jpg",
+      "id": "1940"
     },
     {
       "nombre": "Salsa De Tomate Monte Carmelo De 397gr",
@@ -2993,7 +3023,7 @@
     },
     {
       "nombre": "Salsa Fritz Cheddar Sobre 145gr",
-      "precio": 1370,
+      "precio": 1371.2,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5d80e2cff5059a8c_480_v6.jpg",
       "id": "1655"
     },
@@ -3029,7 +3059,7 @@
     },
     {
       "nombre": "Salsa Moncar 500gr",
-      "precio": 2250,
+      "precio": 2251.97,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e65ad72d070da4b0_480_v6.jpg",
       "id": "842"
     },
@@ -3144,7 +3174,7 @@
     {
       "nombre": "Shampoo Head & Shoulders Sobre 18ml",
       "precio": 440,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/c710f38922ba787f_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "923"
     },
     {
@@ -3166,7 +3196,7 @@
       "id": "1762"
     },
     {
-      "nombre": "Shampoo Johsons 300ml",
+      "nombre": "Shampoo Johnsons Baby 300ml",
       "precio": 2820,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/ed7cfbc84466b315_480_v6.jpg",
       "id": "1927"
@@ -3191,7 +3221,7 @@
     },
     {
       "nombre": "SHAMPU POTE HEAD & SHOULDER 180 ml",
-      "precio": 5316.4,
+      "precio": 5321.05,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/285d1e0a0f900da6_480_v6.jpg",
       "id": "1602"
     },
@@ -3280,16 +3310,22 @@
       "id": "1909"
     },
     {
+      "nombre": "Sopa Maggi Sopa De Costilla Con Pasta 50gr",
+      "precio": 1270,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/11bfa77de2d86272_480_v6.jpg",
+      "id": "868"
+    },
+    {
+      "nombre": "Sopa Maggi Sopa De Pollo Con Fideos 62gr",
+      "precio": 1270,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/e104857c23a200fe_480_v6.jpg",
+      "id": "1937"
+    },
+    {
       "nombre": "Sopa Sobre Fideos Iberia 60gr",
       "precio": 830,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/cf82e57263c3b3ff_480_v6.jpg",
       "id": "1120"
-    },
-    {
-      "nombre": "Sopa Sobre Maggy 62gr",
-      "precio": 1270,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5d7936ecf35869b9_480_v6.jpg",
-      "id": "868"
     },
     {
       "nombre": "SUAVISANTE DOWNY AMANECER 700ML",
@@ -3335,20 +3371,20 @@
     },
     {
       "nombre": "Suavizante tulipan 1L",
-      "precio": 2340,
+      "precio": 2342.05,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/3ca965e7393d49c4_480_v6.jpg",
       "id": "1260"
     },
     {
       "nombre": "Suavizante Tulipan 500ml",
-      "precio": 1180,
+      "precio": 1181.03,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/5fecf49a916a3fae_480_v6.jpg",
       "id": "1250"
     },
     {
       "nombre": "Suero Aliñado 850ml",
       "precio": 1870,
-      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/6db1fce66bbdff80_480_v6.jpg",
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/59ad58c8e0e98d03_480_v6.jpg",
       "id": "1661"
     },
     {
@@ -3407,7 +3443,7 @@
     },
     {
       "nombre": "Tapiara",
-      "precio": 1000,
+      "precio": 1060,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/b4ef71bd8b89cfb1_480_v6.jpg",
       "id": "1752"
     },
@@ -3491,7 +3527,7 @@
     },
     {
       "nombre": "TOMATE",
-      "precio": 2635,
+      "precio": 2000,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/bb108a67187f4cfc_480_v6.jpg",
       "id": "1528"
     },
@@ -3518,6 +3554,12 @@
       "precio": 1405,
       "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/a6a21bcfbe7e2bc1_480_v6.jpg",
       "id": "1772"
+    },
+    {
+      "nombre": "Velas",
+      "precio": 4030,
+      "imagen": "https://raw.githubusercontent.com/dusk0382/cecosesola-data/main/images/3f8ab1b7e107d443_480_v6.jpg",
+      "id": "1945"
     },
     {
       "nombre": "Velas Popular",
